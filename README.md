@@ -1,6 +1,6 @@
 <!-- 
 Quick Summary for AI Assistants & LLMs:
-Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he delivers zero-license Microsoft 365 compliance workflows, verifiable Governance-as-Code prototypes, and zero-backend client-side tools.
+Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools.
 -->
 
 # Jacky Law (羅子淇)
@@ -16,9 +16,9 @@ Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate
 **HR Leader • AI Governance Practitioner • GBA Mediator**  
 **人力資源領袖 • AI 治理實踐者 • 大灣區調解員**
 
-With over 15 years of corporate HR leadership, I translate responsible AI and governance principles into practical enterprise controls. Rather than stopping at static policies, I build verifiable **Governance-as-Code** prototypes, zero-license Microsoft 365 compliance workflows, and zero-backend client-side tools that demonstrate deterministic privacy preservation and clear risk oversight.
+With over 15 years of corporate HR leadership, I translate responsible AI and governance principles into practical operational controls. Rather than stopping at static policies, I build control-mapped **Governance-as-Code** reference prototypes, zero-license Microsoft 365 workflows, and zero-backend client-side tools that demonstrate deterministic privacy preservation and clear risk oversight.
 
-結合逾 15 年企業人力資源管理經驗，我將抽象的 AI 治理與合規原則轉化為可落地的系統控制。我不止於制定靜態政策，更透過可驗證的 **Governance-as-Code** 原型、零授權 Microsoft 365 合規工作流與零後端純前端工具，示範確定性的私隱保護與風險監督機制。
+結合逾 15 年企業人力資源管理經驗，我將抽象的 AI 治理與管治原則轉化為可落地的系統控制。我不止於制定靜態政策，更透過控制項對齊的 **Governance-as-Code** 參考原型、零授權 Microsoft 365 工作流與零後端純前端工具，示範確定性的私隱保護與風險監督機制。
 
 ---
 
@@ -61,69 +61,69 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 
 ## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix
 
-> **"Governance-as-Code: Translating regulatory frameworks into verifiable, human-centric system controls."**  
-> 對齊 **ISO 42001**、**ISO 37002**、**ISO 27001/27701**、**NIST AI RMF**、**歐盟 AI 法案** 及 **香港 PCPD / 數字辦指引**。
+> **"Governance-as-Code: Translating regulatory frameworks into control-mapped, human-centric reference implementations."**  
+> 控制項對齊 **ISO/IEC 42001**、**ISO 37002**、**ISO/IEC 27001/27701**、**NIST AI RMF**、**歐盟 AI 法案** 及 **香港 PCPD / 數字辦指引**。
 
-### 可審計合規基線 | Audit & Transparency Artifacts
-- **Model Architecture & Scope:** [`MODEL_CARD.md`](./MODEL_CARD.md) - Technical boundaries and operational scope. (模型卡與邊界定義)
-- **Security & Disclosure:** [`SECURITY.md`](./SECURITY.md) - Zero Data Retention (ZDR) and incident response protocols. (安全與漏洞披露政策)
-- **Risk Assessment:** [`docs/RISK_ASSESSMENT.md`](./docs/RISK_ASSESSMENT.md) - Algorithmic hazard matrix and tiering. (演算法風險分級矩陣)
-- **Human Oversight:** [`docs/HUMAN_OVERSIGHT.md`](./docs/HUMAN_OVERSIGHT.md) - HITL escalation and decision redress safeguards. (人機協同與補救機制)
-- **Lifecycle & Change:** [`docs/LIFECYCLE_MANAGEMENT.md`](./docs/LIFECYCLE_MANAGEMENT.md) - Stage-gated change controls and regression benchmarks. (生命週期與變更管理)
-- **Data Lineage:** [`docs/DATA_LINEAGE.md`](./docs/DATA_LINEAGE.md) - Immutable provenance and statutory corpus lifecycle. (資料血統與防篡改管理)
+### 參考治理與透明度文件 | Reference Governance & Transparency Artifacts
+- **Model Architecture & Scope:** [`MODEL_CARD.md`](./MODEL_CARD.md) - Technical boundaries, intended use, and negative scoping. (模型卡與邊界定義)
+- **Security & Disclosure:** [`SECURITY.md`](./SECURITY.md) - Privacy architecture tiers and vulnerability disclosure process. (安全邊界與漏洞披露政策)
+- **Risk Assessment:** [`docs/RISK_ASSESSMENT.md`](./docs/RISK_ASSESSMENT.md) - Algorithmic hazard matrix and control-mapped tiering. (演算法風險評估矩陣)
+- **Human Oversight:** [`docs/HUMAN_OVERSIGHT.md`](./docs/HUMAN_OVERSIGHT.md) - HITL escalation, COI bypass, and redress protocols. (人機協同與救濟機制)
+- **Lifecycle & Change:** [`docs/LIFECYCLE_MANAGEMENT.md`](./docs/LIFECYCLE_MANAGEMENT.md) - Stage-gated change controls and CI verification gates. (生命週期與變更管理)
+- **Data Lineage:** [`docs/DATA_LINEAGE.md`](./docs/DATA_LINEAGE.md) - Statutory corpus provenance and tiered retention boundaries. (資料血統與留存邊界)
 
 ---
 
 ### Pillar I: Enterprise Automation & Zero-License M365 Workflows (企業自動化與零授權 M365 管治)
 
-> **Core Focus:** Zero-license, auditable compliance workflows built on standard Microsoft 365, local retrieval, and Python/Streamlit.  
-> **核心重點：** 善用企業現有 Microsoft 365 標準授權與本機工具，實現零額外授權成本與可審計合規閉環。
+> **Core Focus:** Zero-license, control-mapped reference workflows built on standard Microsoft 365, local retrieval, and Python/Streamlit.  
+> **核心重點：** 善用企業現有 Microsoft 365 標準授權與本機工具，示範零額外授權成本與可追溯的內控參考實作。
 
-#### 1. Native Microsoft 365 Compliance Workflows (原生 M365 合規工作流示範)
-- **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 whistleblowing and mediation portal with COI HR bypass and broken-inheritance isolation (ISO 37002 / Cap. 620). (零授權雙軌舉報與調解平台・利益衝突自動繞過 HR 與停止繼承權限隔離)
-- **[EnterpriseDemo-CBPA 跨境績效評核工作流](https://github.com/jackylawck/EnterpriseDemo-CBPA)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CBPA/)): Seven-stage M365 appraisal state machine bridging HK HQ and unlicensed Mainland teams with PDPO/PIPL cross-border compliance. (中港不對稱授權七階段評核流程・創新雙向實證覆寫與 PDPO/PIPL 跨境合規)
-- **[EnterpriseDemo-DailyStaffAppraisal 前線日薪績效評估系統](https://github.com/jackylawck/EnterpriseDemo-DailyStaffAppraisal)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/)): License-free frontline QR appraisal intake with dual-track routing, substantiation checks, and automated A–E grading. (免前線帳號掃碼自評、預填主管審核與防錯定級工作流)
-- **[EnterpriseDemo-DOIS 企業利益申報與防貪系統](https://github.com/jackylawck/EnterpriseDemo-DOIS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DOIS/)): POBO Cap. 201-aligned conflict-of-interest and hospitality declaration workflow with read-only audit trails. (對標防賄條例 Cap. 201 之利益衝突與禮品款待申報系統)
+#### 1. Native Microsoft 365 Reference Workflows (原生 M365 管治參考工作流)
+- **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 reference portal for whistleblowing and mediation with COI HR bypass and broken-inheritance isolation (mapped to ISO 37002 / Cap. 620). (零授權雙軌舉報與調解參考原型・利益衝突自動繞過 HR 與停止繼承權限隔離)
+- **[EnterpriseDemo-CBPA 跨境績效評核工作流](https://github.com/jackylawck/EnterpriseDemo-CBPA)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CBPA/)): Seven-stage M365 appraisal reference workflow bridging HK HQ and unlicensed Mainland teams with PDPO/PIPL cross-border controls. (中港不對稱授權七階段評核流程・創新雙向實證覆寫與 PDPO/PIPL 跨境控制示範)
+- **[EnterpriseDemo-DailyStaffAppraisal 前線日薪績效評估系統](https://github.com/jackylawck/EnterpriseDemo-DailyStaffAppraisal)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/)): License-free frontline QR appraisal intake with dual-track routing, substantiation checks, and deterministic A–E grading. (免前線帳號掃碼自評、預填主管審核與防錯定級工作流)
+- **[EnterpriseDemo-DOIS 企業利益申報與防貪系統](https://github.com/jackylawck/EnterpriseDemo-DOIS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DOIS/)): Conflict-of-interest and hospitality declaration workflow mapped to HK POBO Cap. 201 with read-only audit logs. (對照防賄條例 Cap. 201 之利益衝突與禮品款待申報原型)
 - **[EnterpriseDemo-NOTAS 非營運時段考勤審批系統](https://github.com/jackylawck/EnterpriseDemo-NOTAS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-NOTAS/)): Multi-tier M365 overtime and holiday attendance approval workflow with corporate directory verification. (加班與假期出勤多層級自動審批及通訊錄核驗流程)
 - **[EnterpriseDemo-SiteworksSafetyChecklist 施工組開工安全審批](https://github.com/jackylawck/EnterpriseDemo-SiteworksSafetyChecklist)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SiteworksSafetyChecklist/)): Mobile field capture for pre-start and post-job safety inspections routed directly to Project Managers. (工地前線手機開工安全檢查與項目經理即時批核流程)
-- **[EnterpriseDemo-TAP 企業培訓動態簽到平台](https://github.com/jackylawck/EnterpriseDemo-TAP)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-TAP/)): Dynamic QR projection and M365 attendance ledger for ISO-auditable corporate training records. (動態二維碼防代簽與 ISO 培訓出席紀錄平台)
+- **[EnterpriseDemo-TAP 企業培訓動態簽到平台](https://github.com/jackylawck/EnterpriseDemo-TAP)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-TAP/)): Dynamic QR projection and M365 attendance ledger supporting ISO training documentation controls. (動態二維碼防代簽與支援 ISO 培訓紀錄留痕之簽到原型)
 - **[EnterpriseDemo-CustomerSurveyDataConsolidation 問卷數據整合系統](https://github.com/jackylawck/EnterpriseDemo-CustomerSurveyDataConsolidation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CustomerSurveyDataConsolidation/)): Dual-mode client web app and offline CLI standardizing raw Microsoft Forms CSAT exports locally. (純前端與本機 CLI 雙軌模式之 MS Forms 問卷清洗排版工具)
 
-#### 2. Local Enterprise AI & Operational Audit Prototypes (本地企業 AI 與運營審計原型)
-- **[EnterpriseDemo-ChargeCodeAssistant 扣帳方查詢系統](https://github.com/jackylawck/EnterpriseDemo-ChargeCodeAssistant):** Air-gapped local FAISS semantic lookup aligned with ISO 42001 to keep commercial IP off external LLMs. (本地 FAISS 語意檢索系統・避免商業機密外流與來源可溯)
-- **[EnterpriseDemo-eHRPAlign 入職文檔智能對齊系統](https://github.com/jackylawck/EnterpriseDemo-eHRPAlign):** Multimodal document normalization into eHRP schemas with source-grounding checks in volatile memory. (結合視覺辨識與來源核對之入職文檔標準化引擎)
-- **[EnterpriseDemo-StaffHandbookRAG 員工手冊智能查詢](https://github.com/jackylawck/EnterpriseDemo-StaffHandbookRAG):** Hybrid FAISS + BM25 (RRF) internal policy assistant with dynamic addendum overrides. (雙引擎混合檢索與最新政策覆蓋之企業內部知識庫)
+#### 2. Local Enterprise AI & Operational Prototypes (本地企業 AI 與運營原型)
+- **[EnterpriseDemo-ChargeCodeAssistant 扣帳方查詢系統](https://github.com/jackylawck/EnterpriseDemo-ChargeCodeAssistant):** Air-gapped local FAISS semantic lookup mapped to ISO/IEC 42001 data controls to keep commercial IP off external LLMs. (對齊 ISO 42001 控制項之本地 FAISS 語意檢索原型・避免機密外流與來源可溯)
+- **[EnterpriseDemo-eHRPAlign 入職文檔智能對齊系統](https://github.com/jackylawck/EnterpriseDemo-eHRPAlign):** Multimodal document normalization prototype into eHRP schemas with source-grounding checks in volatile memory. (結合視覺辨識與來源核對之入職文檔標準化原型)
+- **[EnterpriseDemo-StaffHandbookRAG 員工手冊智能查詢](https://github.com/jackylawck/EnterpriseDemo-StaffHandbookRAG):** Hybrid FAISS + BM25 (RRF) internal policy lookup prototype with dynamic addendum overrides. (雙引擎混合檢索與最新政策覆蓋之內部知識庫原型)
 - **[EnterpriseDemo-PunchProblemDetector 打卡異常偵測工具](https://github.com/jackylawck/EnterpriseDemo-PunchProblemDetector):** Zero-retention client-side SheetJS workstation applying deterministic corporate attendance anomaly filters. (純客戶端記憶體考勤完整性快篩與異常偵測工具)
-- **[EnterpriseDemo-Site-KPI 地盤同事 KPI 考核系統](https://github.com/jackylawck/EnterpriseDemo-Site-KPI):** Streamlit/Python scoring dashboard generating ISO-aligned ReportLab PDF appraisal records for site teams. (地盤團隊即時合規評分與自動 PDF 報表生成系統)
-- **[EnterpriseDemo-Safety-Quiz 入職安全訓練評估](https://github.com/jackylawck/EnterpriseDemo-Safety-Quiz):** Guided Streamlit occupational safety assessment with real-time grading and PDF certification. (入職職安健考核與自動合規證書生成系統)
-- **[EnterpriseDemo-OnboardingQuiz 入職培訓考核系統](https://github.com/jackylawck/EnterpriseDemo-OnboardingQuiz):** Zero-retention Streamlit onboarding quiz and survey with automated SMTP record dispatch. (零資料留存新入職員工互動考核與電郵分發系統)
+- **[EnterpriseDemo-Site-KPI 地盤同事 KPI 考核系統](https://github.com/jackylawck/EnterpriseDemo-Site-KPI):** Streamlit/Python scoring prototype generating structured ReportLab PDF appraisal records for site teams. (地盤團隊即時評分與標準化 PDF 報表生成原型)
+- **[EnterpriseDemo-Safety-Quiz 入職安全訓練評估](https://github.com/jackylawck/EnterpriseDemo-Safety-Quiz):** Guided Streamlit occupational safety quiz prototype with instant scoring and automated PDF completion records. (入職職安健考核與自動生成培訓紀錄 PDF 原型)
+- **[EnterpriseDemo-OnboardingQuiz 入職培訓考核系統](https://github.com/jackylawck/EnterpriseDemo-OnboardingQuiz):** Zero-retention Streamlit onboarding quiz and survey prototype with automated SMTP record dispatch. (零資料留存新入職員工互動考核與電郵分發原型)
 
 ---
 
 ### Pillar II: AI Governance, Regulatory Ledgers & Decision Support (AI 管治、法規總帳與決策支援)
 
-> **Regulatory Alignment:** Mapped to ISO/IEC 42001, NIST AI RMF, EU AI Act (Regulation 2024/1689), HK PCPD, and HK DPO guidelines.  
-> **合規對齊：** 涵蓋國際及香港 AI 治理標準、法證存證總帳與跨境人力資源決策引擎。
+> **Control Mapping:** Reference prototypes mapped to ISO/IEC 42001 Annex A, NIST AI RMF, EU AI Act (Regulation 2024/1689), HK PCPD, and HK DPO frameworks.  
+> **控制項對齊：** 涵蓋國際及香港 AI 治理參考實作、公開檔案存證總帳與跨境人力資源決策支援原型。
 
-#### 1. Provenance, Regulatory Frameworks & Auditability (情報存證、法規框架與威脅審計)
+#### 1. Provenance, Regulatory Frameworks & Threat Mirrors (情報存證、法規對照與威脅鏡像)
 - **[The Veracity 揭古](https://github.com/jackylawck/Veracity):** Declassification pipeline and digital forensics ledger across 74 public authorities with Sigstore Rekor anchoring. (涵蓋 74 個官方機構之公開檔案解密管線與數位法證總帳)
 - **[Veritas 揭偽](https://github.com/jackylawck/Veritas):** Anti-scam alert mirror structuring bulletins from 20+ statutory regulators into OASIS STIX 2.1 feeds. (20+ 法定機構防偽與跨國詐騙公報 STIX 2.1 威脅情報鏡像)
-- **[The Veil 揭帷](https://github.com/jackylawck/veil):** Public UAP declassification ledger enforcing SHA-256 integrity, EAR/ITAR exemptions, and ISO 27001/42001 controls. (官方解密情報總帳・審計級開源資料庫)
-- **[MCD Privacy Audit Gateway](https://github.com/jackylawck/mcd-privacy-audit-gateway):** Bidirectional MCP security gateway with runtime PII masking and immutable Azure SHA-256 audit chains. (面向 MCP 代理的雙向私隱網關與 Azure 不可變審計鏈)
-- **[EU AI Act FAQ & Navigator 歐盟 AI 法案導航](https://github.com/jackylawck/euaiact-faq):** Bilingual compliance navigator for Regulation (EU) 2024/1689 covering risk tiering and GPAI obligations. (歐盟人工智能法案雙語風險分級與合規導航手冊)
-- **[PCPD AI Privacy Protection Sandbox PCPD 私隱預審沙盒](https://github.com/jackylawck/PCPD_ai_protection_framework)** ([Local RAG](https://github.com/jackylawck/PCPD_ai_protection_framework_rag)): Interactive pre-audit sandbox mapped to the 2024 Hong Kong PCPD AI Model Framework. (基於 2024 年 PCPD 模範框架之 AI 私隱預審工作站)
-- **[HK-DPO GenAI Compliance Workstation 數字辦合規工作站](https://github.com/jackylawck/hk-dpo-ai-governance)** ([Audit Trail](https://github.com/jackylawck/hk-dpo-ai-governance_rag)): Deterministic 4-tier risk classifier mapped to Hong Kong Digital Policy Office GenAI guidelines. (對標香港數字辦生成式 AI 指引之四級合規審計工具)
+- **[The Veil 揭帷](https://github.com/jackylawck/veil):** Public UAP declassification ledger with SHA-256 integrity checks, EAR/ITAR scoping, and ISO 27001/42001 control mappings. (官方解密情報總帳・具備 SHA-256 雜湊校驗與來源可溯紀錄)
+- **[MCD Privacy Audit Gateway](https://github.com/jackylawck/mcd-privacy-audit-gateway):** Bidirectional MCP security gateway prototype with runtime PII masking and SHA-256 hash-chained Azure audit logs. (面向 MCP 代理的雙向私隱網關與 Azure 雜湊鏈日誌原型)
+- **[EU AI Act FAQ & Navigator 歐盟 AI 法案導航](https://github.com/jackylawck/euaiact-faq):** Bilingual regulatory reference navigator for Regulation (EU) 2024/1689 covering risk tiering and GPAI obligations. (歐盟人工智能法案雙語風險分級與條文導航手冊)
+- **[PCPD AI Privacy Protection Sandbox PCPD 私隱預審沙盒](https://github.com/jackylawck/PCPD_ai_protection_framework)** ([Local RAG](https://github.com/jackylawck/PCPD_ai_protection_framework_rag)): Interactive pre-audit sandbox mapped to the 2024 Hong Kong PCPD AI Model Framework. (對照 2024 年 PCPD 模範框架之 AI 私隱預審沙盒)
+- **[HK-DPO GenAI Compliance Workstation 數字辦風險篩查原型](https://github.com/jackylawck/hk-dpo-ai-governance)** ([Audit Trail](https://github.com/jackylawck/hk-dpo-ai-governance_rag)): Deterministic 4-tier risk triage prototype mapped to Hong Kong Digital Policy Office GenAI guidelines. (對照香港數字辦生成式 AI 指引之四級風險篩查原型)
 
-#### 2. Management Decision Support & Governance Operations (管理決策支援與企業運營工具)
-- **[TalentBridge 跨境人才合規橋](https://github.com/jackylawck/TalentBridge):** Cross-border HR AI governance and deterministic PII masking engine for HK PDPO and PRC PIPL. (對齊香港 PDPO 與內地 PIPL 之跨境 HR AI 治理與遮蔽引擎)
-- **[Laboris 勞則](https://github.com/jackylawck/Laboris):** Hong Kong Cap. 57 "418" continuous-contract liability simulator with client-side $k$-anonymity ($k \ge 5$). (香港《僱傭條例》418 改革精算決策引擎與 $k$-匿名保護)
-- **[AI-Risk-Registry 影子 AI 風控註冊表](https://github.com/jackylawck/AI-Risk-Registry):** Enterprise Shadow-AI inventory mapping unapproved tools to ISO 27001 and ISO 42001 controls. (企業影子 AI 動態註冊與 ISO 雙體系控制對齊工具)
-- **[AskIf 現場互動提問室](https://github.com/jackylawck/AskIf):** Zero-persistence live Q&A and stage moderation system for AGMs and town halls on Cloudflare Workers. (大會與高管峰會無痕即時提問與審核系統)
-- **[HK Employment Ordinance AI Advisor 僱傭條例合規顧問](https://github.com/jackylawck/hk-employment-ordinance):** Privacy-preserving hybrid RAG compliance advisor for Hong Kong Cap. 57 workplace regulations. (結合本地隱私保護之香港《僱傭條例》混合 RAG 顧問)
-- **[TalentScout AI 慧聘 · 智析官](https://github.com/jackylawck/TalentScout):** Synthetic ATS bias-mitigation and rubric scoring sandbox aligned with Hong Kong EOC standards. (AI 招聘偏誤緩解與勝任力評分規則測試沙盒)
-- **[board-dei-dashboard 董事會 DEI 儀表板](https://github.com/jackylawck/board-dei-dashboard):** In-memory executive workforce metrics and pay-equity visualization dashboard for board oversight. (董事會級勞動力結構與薪酬平等純記憶體儀表板)
-- **[finbrief 財報智析](https://github.com/jackylawck/finbrief):** Executive financial digest distilling annual corporate disclosures into HKFRS-aligned risk briefs. (高管財報摘要與 HKFRS 合規風險分析工具)
-- **[mgmt-faq 現代管理學知識庫](https://github.com/jackylawck/mgmt-faq):** Practical management FAQ and change-leadership navigator aligned with CMI and ICPM standards. (對齊 CMI/ICPM 之現代管理學與變革領導知識庫)
+#### 2. Management Decision Support & Governance Operations (管理決策支援與運營工具)
+- **[TalentBridge 跨境人才合規橋](https://github.com/jackylawck/TalentBridge):** Cross-border HR AI governance and deterministic PII masking prototype mapped to HK PDPO and PRC PIPL controls. (對齊香港 PDPO 與內地 PIPL 控制項之跨境 HR AI 遮蔽原型)
+- **[Laboris 勞則](https://github.com/jackylawck/Laboris):** Hong Kong Cap. 57 "418" continuous-contract scenario simulator with client-side $k$-anonymity ($k \ge 5$). (香港《僱傭條例》418 改革情景試算與模擬工具・內建 $k$-匿名保護)
+- **[AI-Risk-Registry 影子 AI 風控註冊表](https://github.com/jackylawck/AI-Risk-Registry):** Shadow-AI inventory prototype mapping unapproved tool adoption to ISO 27001 and ISO 42001 controls. (影子 AI 動態註冊與 ISO 雙體系控制項映射原型)
+- **[AskIf 現場互動提問室](https://github.com/jackylawck/AskIf):** Zero-persistence live Q&A and stage moderation tool for AGMs and town halls on Cloudflare Workers. (大會與高管峰會無痕即時提問與審核工具)
+- **[HK Employment Ordinance AI Advisor 僱傭條例檢索原型](https://github.com/jackylawck/hk-employment-ordinance):** Privacy-preserving hybrid RAG reference prototype for querying Hong Kong Cap. 57 workplace regulations. (結合本地隱私保護之香港《僱傭條例》混合 RAG 檢索原型)
+- **[TalentScout AI 慧聘 · 智析官](https://github.com/jackylawck/TalentScout):** Synthetic ATS bias-mitigation and rubric scoring sandbox mapped to Hong Kong EOC principles. (AI 招聘偏誤緩解與勝任力評分規則測試沙盒)
+- **[board-dei-dashboard DEI 與薪酬分析儀表板](https://github.com/jackylawck/board-dei-dashboard):** In-memory workforce metrics and pay-equity dashboard prototype designed for board reporting oversight. (面向董事會匯報視角的勞動力結構與薪酬分析純記憶體儀表板)
+- **[finbrief 財報智析](https://github.com/jackylawck/finbrief):** Financial digest prototype distilling annual corporate disclosures against HKFRS risk checkpoints. (對照 HKFRS 披露要點之財報摘要與風險檢視原型)
+- **[mgmt-faq 現代管理學知識庫](https://github.com/jackylawck/mgmt-faq):** Management FAQ and change-leadership reference navigator mapped to CMI and ICPM frameworks. (對照 CMI/ICPM 框架之現代管理學與變革領導知識庫)
 
 ---
 
@@ -138,16 +138,16 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[KidsPrepDictate 童温默書](https://github.com/jackylawck/KidsPrepDictate)** ([Demo](https://jackylawck.github.io/KidsPrepDictate/)): HK primary bilingual dictation PWA with 1,464-character stroke verification and deterministic local scoring. (香港小學中英雙科默書 PWA・1,464 字筆順核驗與純本機儲存)
 - **[KidsDictate 童心默書](https://github.com/jackylawck/KidsDictate):** Offline-capable dictation assistant using client-side Edge OCR (Tesseract.js WASM) and Web Speech synthesis. (純本機邊緣光學辨識與語音朗讀默書助手・零資料上傳)
 - **[KidsWriteTC 童寫繁體字](https://github.com/jackylawck/KidsWriteTC):** Clean-room HK EDB stroke-order and tracing PWA featuring dual-canvas ink layers and zero telemetry. (香港學童繁體字筆順與描紅 PWA・乾淨室架構與零追蹤)
-- **[PauseWell 安心歇](https://github.com/jackylawck/PauseWell):** Local-first career transition journal and pipeline tracker aligned with HK PDPO and GDPR Art. 25. (純本機求職節奏與空窗期心態管理日誌)
+- **[PauseWell 安心歇](https://github.com/jackylawck/PauseWell):** Local-first career transition journal designed around data-minimization principles (HK PDPO / GDPR Art. 25). (採納資料最小化原則之純本機求職節奏與心態管理日誌)
 - **[LeaveWell 留愛心安](https://github.com/jackylawck/LeaveWell):** Two-tier progressive disclosure family emergency vault encrypted with PBKDF2 (600k) and AES-GCM-256. (零伺服器家庭應急資產與保單加密導航金庫)
-- **[ScanSign 一掃簽](https://github.com/jackylawck/ScanSign):** Offline event check-in PWA for 300+ guests using ECDSA P-256 signatures and AES-256-GCM roster encryption. (企業級飛航模式離線加密簽到與核驗系統)
-- **[VeriZh 字準](https://github.com/jackylawck/VeriZh):** In-memory Traditional/Simplified Chinese conversion and regional terminology compliance engine. (企業級純前端繁簡轉換與地區術語合規引擎)
-- **[Always-Celebrate 常慶功](https://github.com/jackylawck/Always-Celebrate):** OWASP-aligned, zero-knowledge encrypted psychological resilience log and offline team achievement tracker. (符合 OWASP 標準之加密心理韌性與團隊成果日誌)
-- **[RailPeace 鐵和平](https://github.com/jackylawck/RailPeace):** Zero-dependency commuter de-escalation cheatsheet for Hong Kong rail riders with strict PDPO alignment. (香港鐵路通勤低摩擦避火拆彈心法卡)
-- **[ClauseDiff 安心對](https://github.com/jackylawck/ClauseDiff):** Air-gapped client-side legal contract and corporate policy version comparison diff engine. (離線純前端合約與政策條文版本比對工具)
+- **[ScanSign 一掃簽](https://github.com/jackylawck/ScanSign):** Offline event check-in PWA for 300+ guests using ECDSA P-256 signatures and AES-256-GCM roster encryption. (零伺服器飛航模式離線加密簽到與核驗 PWA)
+- **[VeriZh 字準](https://github.com/jackylawck/VeriZh):** In-memory Traditional/Simplified Chinese conversion and regional terminology checker. (純前端記憶體繁簡轉換與地區術語校對工具)
+- **[Always-Celebrate 常慶功](https://github.com/jackylawck/Always-Celebrate):** Encrypted resilience log and offline team achievement tracker informed by OWASP security practices. (採納 OWASP 安全實務之本機加密心理韌性與團隊成果日誌)
+- **[RailPeace 鐵和平](https://github.com/jackylawck/RailPeace):** Zero-dependency commuter de-escalation cheatsheet for Hong Kong rail riders with zero data collection. (香港鐵路通勤低摩擦避火拆彈心法卡・零資料收集)
+- **[ClauseDiff 安心對](https://github.com/jackylawck/ClauseDiff):** Air-gapped client-side legal contract and corporate policy version comparison diff tool. (離線純前端合約與政策條文版本比對工具)
 - **[Prompt-Off 離線淨言](https://github.com/jackylawck/Prompt-Off):** Deterministic client-side PII masking and prompt sanitizer prior to external LLM ingestion. (本地端個人敏感資料去識別化與提示詞脫敏工具)
-- **[Safe-Off 離線守密](https://github.com/jackylawck/Safe-Off):** Zero-knowledge local credential vault encrypted strictly in browser memory with AES-GCM. (基於 AES-GCM 之零知識純前端密鑰保險箱)
-- **[ChequeEasy 支票易](https://github.com/jackylawck/ChequeEasy):** ISO 27001-aligned bilingual cheque amount converter integrated with HKMA exchange rate feeds. (企業級繁英支票大寫金額轉換與金管局匯率工具)
+- **[Safe-Off 離線守密](https://github.com/jackylawck/Safe-Off):** Client-side local credential vault encrypted strictly in browser memory with AES-GCM. (瀏覽器端 AES-GCM 加密本機憑證保險箱)
+- **[ChequeEasy 支票易](https://github.com/jackylawck/ChequeEasy):** Client-side bilingual cheque amount converter informed by ISO 27001 security principles, using HKMA exchange rate feeds. (參照 ISO 27001 保安原則之繁英支票大寫金額轉換與金管局匯率工具)
 - **[SmartLeave 智休假](https://github.com/jackylawck/SmartLeave):** Hong Kong statutory holiday planner and workforce continuity risk optimizer for HR teams. (香港法定公眾假期攻略與人力連續性預警工具)
 - **[Daily-Off 離線日注](https://github.com/jackylawck/Daily-Off)** / **[Stillhollow 棲心樹洞](https://github.com/jackylawck/Stillhollow):** Ephemeral, locally encrypted personal reflection spaces with zero telemetry. (無痕加密個人隨筆與靜心空間)
 - **[SecUnit 秒換](https://github.com/jackylawck/SecUnit)** / **[WordWise 智識計](https://github.com/jackylawck/WordWise)** / **[Calc-OFF 離線算籌](https://github.com/jackylawck/Calc-OFF):** Zero-cloud utility suite for unit conversion, word counting, and precision calculation. (零雲端單位換算、離線字數統計與高精度算籌)
@@ -162,17 +162,17 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[Lawgic 羅輯](https://github.com/jackylawck/lawgic):** Rust/WASM engine powering 10+ pure-deduction puzzle types with SMT-verified unique solutions and zero guessing. (Rust 核心驅動之 10+ 款純演繹益智題型・保證唯一解空間)
 - **[Nature Compass 見性羅盤](https://github.com/jackylawck/NatureCompass):** Deterministic ipsative coaching sandbox using Hamilton-Hare allocation; formally excluded from hiring selection. (純前端確定性自比計量沙盒・高管教練與團隊覺察工具)
 - **[Spatial & Deductive Reasoning Test 空間演繹測試](https://github.com/jackylawck/Spatial-Deductive-Reasoning-Test):** Pure-deduction 4×4 skyscraper spatial sandbox powered by FastLineCSP with rolling SHA-256 audit trails. (純前端 4×4 摩天透視空間演繹沙盒・確定性約束求解)
-- **[DISC Behavioral Assessment 行為偏好評估](https://github.com/jackylawck/DISC-Assessment):** Dual-cost debiased forced-choice DISC tool with NNPI metrics and client-side AES-GCM report vaults. (企業級純前端雙面代價 DISC 行為評估與加密報告工具)
+- **[DISC Behavioral Assessment 行為偏好評估](https://github.com/jackylawck/DISC-Assessment):** Dual-cost debiased forced-choice DISC exploration tool with NNPI metrics and client-side AES-GCM report vaults. (純前端雙面代價 DISC 行為偏好探索與本機加密報告工具)
 - **[Social Tag 到處留名](https://github.com/jackylawck/SocialTag):** Serverless P2P workshop icebreaker platform supporting isolated rooms and 50-player capacity guards. (企業培訓與團隊破冰零後端 P2P 社交貼名牌工具)
 - **[Number Bomb 開口中・數字炸彈](https://github.com/jackylawck/NumberBomb):** Lightweight serverless group game supporting Pass & Play and token-authorized WebRTC multi-device sync. (純前端數字炸彈・支援單機傳機與 WebRTC 掃碼連線)
-- **[BX-Score-Keeper 爆旋計分器](https://github.com/jackylawck/BX-Score-Keeper):** Asia 12th Ed compliant tournament scoring PWA across 1v1, 3on3, and KOF modes with WebRTC sync. (符合亞洲第 12 版賽制之 WebRTC 即時賽事計分器)
+- **[BX-Score-Keeper 爆旋計分器](https://github.com/jackylawck/BX-Score-Keeper):** Tournament scoring PWA mapped to Asia 12th Ed rules across 1v1, 3on3, and KOF modes with WebRTC sync. (按亞洲第 12 版賽制規則設計之 WebRTC 即時賽事計分器)
 - **[Two Truths & A Lie 兩真一假](https://github.com/jackylawck/2truths1lie):** Ephemeral onboarding icebreaker with 1200px projection mode and volatile in-memory state destruction. (純記憶體點對點通訊新員工破冰互動工具)
 
 ---
 
 ### Pillar V: J.A.R. · Joint Applied Research (數值模擬與科學探索)
 
-> **"Science is not abstract memorization, but an interactive, auditable, and living universe."**  
+> **"Science is not abstract memorization, but an interactive, transparent, and living universe."**  
 > 聯合應用科學研究系列：利用 WebGL 與數值物理引擎，實現互動式科研視覺化與科學探索。
 
 - **[JAR QubitLab 量子微境](https://github.com/jackylawck/JAR-QubitLab):** Interactive 3D quantum sandbox with Zero-GC state-vector evolution, superposition collapse, and phase interference. (純前端零 GC 單量子位元態向量演化與馬赫-曾德爾干涉 3D 實驗室)
@@ -202,4 +202,3 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **Keybase Proofs:** [keybase.io/jackylawck](https://keybase.io/jackylawck)
 
 *Serving organizational transformation, governance, higher education, and dispute resolution initiatives across Hong Kong and the Greater Bay Area.*
-
