@@ -36,6 +36,9 @@ A lifelong learner navigating human capital, organizational transformation, and 
 
 ## 專業資質與領域認證 | Credentials & Domain Background
 
+<details>
+<summary><strong>展開查看專業資質、三體系主導稽核員、大灣區調解員及學歷明細</strong></summary>
+
 - **HR & Organizational Leadership:** Fellow Member of HKIHRM (**F.I.H.R.M.(HK)**), with 15+ years leading corporate people strategy and organizational change. [Verified via HKIHRM Roster](https://www.hkihrm.org/fellow-member-list/) (香港人力資源管理學會資深會員)
 - **Board-Level Governance:** Fellow Member of The Hong Kong Institute of Directors (**FHKIoD**), focusing on ethical AI oversight and board risk governance. [Verified via HKIoD Registry](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/) (香港董事學會資深會員)
 - **Management Systems Auditing:** [Credly Verified: Fellow of Management Systems Auditing](https://www.credly.com/badges/c6abd067-0cd9-47c5-bcbd-8becd6e86429/public_url) (三體系主導稽核員)
@@ -47,15 +50,22 @@ A lifelong learner navigating human capital, organizational transformation, and 
 - **Tech Community & Cloud Foundations:** Full Member of HKCS ([MHKCS Verified](https://hkcs.org.hk/verify/?id=019dd246-6cba-724a-8360-476e1965a1fb)); Member in **HKCS iLEAP (Cohort 8)**; Certified [OCI 2025 Generative AI Professional](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=E9A6CD33539B3B4476ECF08CDF00F0935F8A39101F74B1C929B7683E4FCF4096). (香港電腦學會會員、iLEAP 第八期成員及甲骨文生成式 AI 專業認證)
 - **Academic Background:** Master of Laws (**LL.M. in Common Law**) & Master of Arts (**M.A. in Sociology**), **The Chinese University of Hong Kong (CUHK)**; Registered Researcher ([ORCID: 0009-0006-0855-0842](https://orcid.org/0009-0006-0855-0842)). (香港中文大學普通法法學碩士 & 社會學文學碩士)
 
+</details>
+
 ---
 
 ## 密碼學身分與存證機制 | Cryptographic Integrity & Provenance
+
+<details>
+<summary><strong>展開查看 GPG 簽章、Keybase 跨平台存證與 Sigstore 透明度紀錄</strong></summary>
 
 To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來源真實性)** across governance artifacts:
 
 - **GPG Key ID:** `FFA3E47793F1CA32` (Commits are cryptographically signed with Verified badges).
 - **Keybase Proof:** Cross-platform identity chain anchoring GitHub, domain, and GPG keys at [keybase.io/jackylawck](https://keybase.io/jackylawck).
 - **Sigstore Keyless Attestation:** Automated CI/CD release digests anchored onto the public Rekor transparency log.
+
+</details>
 
 ---
 
@@ -66,6 +76,10 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > *Scope Note: All repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice.*
 
 ### 參考治理與透明度文件 | Reference Governance & Transparency Artifacts
+
+<details>
+<summary><strong>展開查看 6 項參考治理與透明度基線文件（Model Card、Security、Risk、Oversight、Lifecycle、Data Lineage）</strong></summary>
+
 - **Model Architecture & Scope:** [`MODEL_CARD.md`](./MODEL_CARD.md) - Technical boundaries, intended use, and negative scoping. (模型卡與邊界定義)
 - **Security & Disclosure:** [`SECURITY.md`](./SECURITY.md) - Privacy architecture tiers and vulnerability disclosure process. (安全邊界與漏洞披露政策)
 - **Risk Assessment:** [`docs/RISK_ASSESSMENT.md`](./docs/RISK_ASSESSMENT.md) - Algorithmic hazard matrix and control-mapped tiering. (演算法風險評估矩陣)
@@ -73,12 +87,17 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **Lifecycle & Change:** [`docs/LIFECYCLE_MANAGEMENT.md`](./docs/LIFECYCLE_MANAGEMENT.md) - Stage-gated change controls and CI verification gates. (生命週期與變更管理)
 - **Data Lineage:** [`docs/DATA_LINEAGE.md`](./docs/DATA_LINEAGE.md) - Statutory corpus provenance and tiered retention boundaries. (資料血統與留存邊界)
 
+</details>
+
 ---
 
 ### Pillar I: Enterprise Automation & Zero-License M365 Workflows (企業自動化與零授權 M365 管治)
 
 > **Core Focus:** Zero-license, control-mapped reference workflows built on standard Microsoft 365, local retrieval, and Python/Streamlit.  
 > **核心重點：** 善用企業現有 Microsoft 365 標準授權與本機工具，示範零額外授權成本與可追溯的內控參考實作。
+
+<details>
+<summary><strong>展開查看 Pillar I 全部 15 個項目（8 項原生 M365 參考工作流 + 7 項本地企業原型）</strong></summary>
 
 #### 1. Native Microsoft 365 Reference Workflows (原生 M365 管治參考工作流)
 - **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 reference portal for whistleblowing and mediation with COI HR bypass and broken-inheritance isolation (mapped to ISO 37002 / Cap. 620). (零授權雙軌舉報與調解參考原型・利益衝突自動繞過 HR 與停止繼承權限隔離)
@@ -99,12 +118,17 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[EnterpriseDemo-Safety-Quiz 入職安全訓練評估](https://github.com/jackylawck/EnterpriseDemo-Safety-Quiz)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-Safety-Quiz/)): Guided Streamlit occupational safety quiz prototype with instant scoring and automated PDF completion records. (入職職安健考核與自動生成培訓紀錄 PDF 原型)
 - **[EnterpriseDemo-OnboardingQuiz 入職培訓考核系統](https://github.com/jackylawck/EnterpriseDemo-OnboardingQuiz)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-OnboardingQuiz/)): Zero-retention Streamlit onboarding quiz and survey prototype with automated SMTP record dispatch. (零資料留存新入職員工互動考核與電郵分發原型)
 
+</details>
+
 ---
 
 ### Pillar II: AI Governance, Regulatory Ledgers & Decision Support (AI 管治、法規總帳與決策支援)
 
 > **Control Mapping:** Reference prototypes mapped to ISO/IEC 42001 Annex A, NIST AI RMF, EU AI Act (Regulation 2024/1689), HK PCPD, and HK DPO frameworks.  
 > **控制項對齊：** 涵蓋國際及香港 AI 治理參考實作、公開檔案存證總帳與跨境人力資源決策支援原型。
+
+<details>
+<summary><strong>展開查看 Pillar II 全部 20 個項目（9 項情報存證與法規對照 + 11 項決策支援與運營原型）</strong></summary>
 
 #### 1. Provenance, Regulatory Frameworks & Threat Mirrors (情報存證、法規對照與威脅鏡像)
 - **[The Veracity 揭古](https://github.com/jackylawck/Veracity)** ([Demo](https://jackylawck.github.io/Veracity/)): Declassification pipeline and digital forensics ledger across 74 public authorities with Sigstore Rekor anchoring. (涵蓋 74 個官方機構之公開檔案解密管線與數位法證總帳)
@@ -128,12 +152,17 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[finbrief 財報智析](https://github.com/jackylawck/finbrief)** ([Demo](https://jackylawck.github.io/finbrief/)): Financial digest prototype distilling annual corporate disclosures against HKFRS risk checkpoints. (對照 HKFRS 披露要點之財報摘要與風險檢視原型)
 - **[Mgmt-faq 現代管理學知識庫](https://github.com/jackylawck/Mgmt-faq)** ([Demo](https://jackylawck.github.io/Mgmt-faq/)): Management FAQ and change-leadership reference navigator mapped to CMI and ICPM frameworks. (對照 CMI/ICPM 框架之現代管理學與變革領導知識庫)
 
+</details>
+
 ---
 
 ### Pillar III: Zero-Trust & Privacy-by-Design Client Tools (零信任純前端工具矩陣)
 
 > **Core Standard:** Zero-backend execution, strict CSP, zero third-party relays, and zero telemetry. Offline suites run locally without uploading user files; direct-connect BYOK clients enforce RAM-only custody with explicit cloud-endpoint boundaries.  
 > **核心標準：** 零後端執行、嚴格 CSP、零第三方中轉與零追蹤。離線工具本地運算不上傳檔案；直連型 BYOK 工具採純記憶體密鑰托管並明示官方 API 邊界。
+
+<details>
+<summary><strong>展開查看 Pillar III 全部 27 個純前端工具（BYOK 連接器、本地影音、學童默書、加密金庫與效率工具）</strong></summary>
 
 - **[DeepGate Zero 零痕深索](https://github.com/jackylawck/DeepGate-Zero)** ([Demo](https://jackylawck.github.io/DeepGate-Zero/)): Zero-backend, RAM-only BYOK DeepSeek client with strict CSP, `sk-` DLP guards, and FinOps cache tracking. (零後端純記憶體 DeepSeek 連接器・零本地儲存；提示詞直連官方 API，本地零留存不等於雲端零留存)
 - **[SlimVid 片纖瘦](https://github.com/jackylawck/SlimVid)** ([Demo](https://jackylawck.github.io/SlimVid/)): Browser-local, zero-upload 4K/HEVC video compressor powered by WebCodecs and FFmpeg.wasm with strict CSP. (瀏覽器本地零上傳影片壓縮器・WebCodecs 加速與 FFmpeg.wasm 兜底)
@@ -160,12 +189,17 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[Daily-Off 離線日注](https://github.com/jackylawck/Daily-Off)** ([Demo](https://jackylawck.github.io/Daily-Off/)) / **[Stillhollow 棲心樹洞](https://github.com/jackylawck/Stillhollow)** ([Demo](https://jackylawck.github.io/Stillhollow/)): Ephemeral, locally encrypted personal reflection spaces with zero telemetry. (無痕加密個人隨筆與靜心空間)
 - **[SecUnit 秒換](https://github.com/jackylawck/SecUnit)** ([Demo](https://jackylawck.github.io/SecUnit/)) / **[WordWise 智識計](https://github.com/jackylawck/WordWise)** ([Demo](https://jackylawck.github.io/WordWise/)) / **[Calc-OFF 離線算籌](https://github.com/jackylawck/Calc-OFF)** ([Demo](https://jackylawck.github.io/Calc-OFF/)): Zero-cloud utility suite for unit conversion, word counting, and precision calculation. (零雲端單位換算、離線字數統計與高精度算籌)
 
+</details>
+
 ---
 
 ### Pillar IV: Organizational Agility, P2P & Cognitive Tools (敏捷互動與認知工具)
 
 > **"Reasoning without guesswork; engagement without surveillance."**  
 > 將確定性演算法與點對點通訊融入組織培訓、團隊互動與思維啟蒙。
+
+<details>
+<summary><strong>展開查看 Pillar IV 全部 9 個項目（Rust/WASM 純演繹邏輯、自比計量沙盒與零後端 P2P 團隊工具）</strong></summary>
 
 - **[Lawgic 羅輯](https://github.com/jackylawck/Lawgic)** ([Demo](https://jackylawck.github.io/Lawgic/)): Rust/WASM engine powering 10+ pure-deduction puzzle types with SMT-verified unique solutions and zero guessing. (Rust 核心驅動之 10+ 款純演繹益智題型・保證唯一解空間)
 - **[Nature Compass 見性羅盤](https://github.com/jackylawck/NatureCompass)** ([Demo](https://jackylawck.github.io/NatureCompass/)): Deterministic ipsative coaching sandbox using Hamilton-Hare allocation; formally excluded from hiring selection. (純前端確定性自比計量沙盒・高管教練與團隊覺察工具)
@@ -177,6 +211,8 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[Two Truths & A Lie 兩真一假](https://github.com/jackylawck/2truths1lie)** ([Demo](https://jackylawck.github.io/2truths1lie/)): Ephemeral onboarding icebreaker with 1200px projection mode and volatile in-memory state destruction. (純記憶體點對點通訊新員工破冰互動工具)
 - **[EatAndSpin](https://github.com/jackylawck/EatAndSpin)** ([Demo](https://jackylawck.github.io/EatAndSpin/)): Lightweight client-side randomizer wheel for group lunch and team activity selection. (純前端團隊聚餐與活動隨機轉盤工具)
 
+</details>
+
 ---
 
 ### Pillar V: J.A.R. · Joint Applied Research (數值模擬與科學探索)
@@ -184,30 +220,17 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > **"Science is not abstract memorization, but an interactive, transparent, and living universe."**  
 > 聯合應用科學研究系列：利用 WebGL 與數值物理引擎，實現互動式科學視覺化與數值模擬沙盒。
 
+<details>
+<summary><strong>展開查看 Pillar V 全部 8 個數值模擬沙盒（量子態演化、克爾黑洞、核融合、航天對接與剛體物理）</strong></summary>
+
 - **[JAR QubitLab 量子微境](https://github.com/jackylawck/JAR-QubitLab)** ([Demo](https://jackylawck.github.io/JAR-QubitLab/)): Interactive 3D quantum sandbox with Zero-GC state-vector evolution, superposition collapse, and phase interference. (純前端零 GC 單量子位元態向量演化與馬赫-曾德爾干涉 3D 實驗室)
 - **[JAR Black Hole 黑洞奇異點](https://github.com/jackylawck/JAR-Black-Hole)** ([Demo](https://jackylawck.github.io/JAR-Black-Hole/)): Kerr black hole WebGL ray-tracer modeling 4D Carter geodesics and Novikov-Thorne accretion disks. (廣義相對論克爾黑洞光線追蹤與相對論吸積盤模擬)
 - **[JAR Fusion Core 聚變核心](https://github.com/jackylawck/JAR-fusion-core)** ([Demo](https://jackylawck.github.io/JAR-fusion-core/)): 1.5D Tokamak nuclear fusion simulator implementing Crank-Nicolson plasma heat-transport modeling. (1.5D 托卡馬克核融合電漿熱傳導數值模擬)
 - **[JAR Above Tiangong 天宮之上](https://github.com/jackylawck/JAR-Above-Tiangong)** ([Demo](https://jackylawck.github.io/JAR-Above-Tiangong/)): 6-DoF orbital rendezvous and docking simulator built on Clohessy-Wiltshire relative mechanics. (6 自由度太空站交會對接與相對軌道力學沙盒)
 - **[JAR Skybound 衝上雲霄](https://github.com/jackylawck/JAR-Skybound)** ([Demo](https://jackylawck.github.io/JAR-Skybound/)): 6-DoF flight dynamics simulator combining NASA CRM aerodynamics and Pacejka landing-gear physics. (基於 NASA CRM 跨音速氣動數據之 6 自由度飛行模擬器)
 - **[JarAscent 躍上穹蒼](https://github.com/jackylawck/JarAscent)** ([Demo](https://jackylawck.github.io/JarAscent/)): Rocket launch and orbital insertion sandbox implementing RK4 numerical integration and J2 perturbation. (結合 RK4 數值積分與 J2 攝動之運載火箭入軌沙盒)
-- **[JAR Beyond the Hand 在手之上](https://github.com/jackylawck/JAR-Beyond-the-Hand)** ([Demo](https://jackylawck.github.io/JAR-Beyond-the-Hand/)): 6-DoF robotic arm kinematics simulator featuring real-time CCD-IK and DLS singularity avoidance. (具備實時奇異點規避之 6 自由度機械臂運動學模擬器)
+- **[JAR Beyond the Hand 在手之上](https://github.com/jackylawck/JAR-Beyond-the-Hand)** ([Demo](https://jackylawck.github.io/JAR-Beyond-the-Hand/)): 6-DoF robotic arm kinematic simulator featuring real-time CCD-IK and DLS singularity avoidance. (具備實時奇異點規避之 6 自由度機械臂運動學模擬器)
 - **[Jayblade 爆上陀螺](https://github.com/jackylawck/Jayblade)** ([Demo](https://jackylawck.github.io/Jayblade/)): 3D rigid-body battle physics simulator showcasing a 240Hz engine and WebRTC state synchronization. (基於 240Hz 剛體物理引擎與 WebRTC 同步之戰鬥陀螺模擬器)
-
----
-
-## 媒體專欄與評論 | Thought Leadership & Columns
-
-<details>
-<summary><strong>展開查看 8 篇本地媒體專欄（EDUplus.hk 進修生活、JobMarket 求職廣場）</strong></summary>
-
-- [智能叛變與我何干？企業「招聘」科技工具的不二法門](https://www.eduplus.hk/llm/article.php?artid=1173&llmid=35&ieid=105&cindex=3&mid=16) — *EDUplus.hk 進修生活* (AI procurement governance & tool selection)
-- [慎防千倍效率瞬間歸零：企業與人才如何留一手？](https://www.eduplus.hk/llm/article.php?artid=1160&llmid=35&ieid=102&cindex=3&mid=16) — *EDUplus.hk 進修生活* (Operational resilience & human fallback capability)
-- [當人們極力擁抱新科技 為何仍為陀螺着迷？](https://eduplus.hk/llm/article.php?artid=1149&llmid=35&ieid=101&cindex=3&mid=16) — *EDUplus.hk 進修生活* (Tactile human connection in an AI-driven era)
-- [新時代的ABCD：贏在未來的關鍵其實是E與F](https://eduplus.hk/llm/article.php?artid=1138&llmid=35&ieid=100&cindex=3&mid=16) — *EDUplus.hk 進修生活* (Empathy and flexibility alongside AI, Big Data & Cloud)
-- [職場上的第一場衝突沒有煙硝 卻極具破壞性](https://eduplus.hk/llm/article.php?artid=1127&llmid=35&ieid=99&cindex=3&mid=16) — *EDUplus.hk 進修生活* (Early workplace conflict resolution & mediation)
-- [高手在民間 從平民爆紅短片看平凡人才](https://eduplus.hk/llm/article.php?artid=1116&llmid=35&ieid=98&cindex=3&mid=16) — *EDUplus.hk 進修生活* (Grassroots talent discovery & inclusive management)
-- [能力越大責任越大 生成式AI對HR的治理挑戰](https://www.jobmarket.com.hk/Article/%E8%83%BD%E5%8A%9B%E8%B6%8A%E5%A4%A7%E8%B2%AC%E4%BB%BB%E8%B6%8A%E5%A4%A7%20%E7%94%9F%E6%88%90%E5%BC%8FAI%E5%B0%8DHR%E7%9A%84%E6%B2%BB%E7%90%86%E6%8C%91%E6%88%B0) — *JobMarket 求職廣場* (GenAI governance responsibilities for HR leaders)
-- [AI焦慮蔓延何不當作放個「長假」？](https://www.jobmarket.com.hk/Article/AI%e7%84%a6%e6%85%ae%e8%94%93%e5%bb%b6%e4%bd%95%e4%b8%8d%e7%95%b6%e4%bd%9c%e6%94%be%e5%80%8b%e3%80%8c%e9%95%b7%e5%81%87%e3%80%8d%ef%bc%9f) — *JobMarket 求職廣場* (Navigating workplace AI anxiety & career pacing)
 
 </details>
 
