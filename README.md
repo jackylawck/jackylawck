@@ -37,7 +37,7 @@ A lifelong learner navigating human capital, organizational transformation, and 
 ## 專業資質與領域認證 | Credentials & Domain Background
 
 <details>
-<summary><strong>展開查看專業資質、三體系主導稽核員、大灣區調解員及學歷明細</strong></summary>
+<summary><strong>View full credentials & academic background | 展開完整資質與學歷明細</strong></summary>
 
 - **HR & Organizational Leadership:** Fellow Member of HKIHRM (**F.I.H.R.M.(HK)**), with 15+ years leading corporate people strategy and organizational change. [Verified via HKIHRM Roster](https://www.hkihrm.org/fellow-member-list/) (香港人力資源管理學會資深會員)
 - **Board-Level Governance:** Fellow Member of The Hong Kong Institute of Directors (**FHKIoD**), focusing on ethical AI oversight and board risk governance. [Verified via HKIoD Registry](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/) (香港董事學會資深會員)
@@ -57,7 +57,7 @@ A lifelong learner navigating human capital, organizational transformation, and 
 ## 密碼學身分與存證機制 | Cryptographic Integrity & Provenance
 
 <details>
-<summary><strong>展開查看 GPG 簽章、Keybase 跨平台存證與 Sigstore 透明度紀錄</strong></summary>
+<summary><strong>View verification keys & provenance proofs | 展開身分簽章與來源存證細節</strong></summary>
 
 To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來源真實性)** across governance artifacts:
 
@@ -78,7 +78,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 ### 參考治理與透明度文件 | Reference Governance & Transparency Artifacts
 
 <details>
-<summary><strong>展開查看 6 項參考治理與透明度基線文件（Model Card、Security、Risk、Oversight、Lifecycle、Data Lineage）</strong></summary>
+<summary><strong>View 6 reference governance documents | 展開 6 項參考治理與透明度文件</strong></summary>
 
 - **Model Architecture & Scope:** [`MODEL_CARD.md`](./MODEL_CARD.md) - Technical boundaries, intended use, and negative scoping. (模型卡與邊界定義)
 - **Security & Disclosure:** [`SECURITY.md`](./SECURITY.md) - Privacy architecture tiers and vulnerability disclosure process. (安全邊界與漏洞披露政策)
@@ -97,7 +97,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > **核心重點：** 善用企業現有 Microsoft 365 標準授權與本機工具，示範零額外授權成本與可追溯的內控參考實作。
 
 <details>
-<summary><strong>展開查看 Pillar I 全部 15 個項目（8 項原生 M365 參考工作流 + 7 項本地企業原型）</strong></summary>
+<summary><strong>View all 15 projects (8 M365 workflows · 7 local prototypes) | 展開 15 個項目（8 項 M365 工作流 · 7 項本地原型）</strong></summary>
 
 #### 1. Native Microsoft 365 Reference Workflows (原生 M365 管治參考工作流)
 - **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 reference portal for whistleblowing and mediation with COI HR bypass and broken-inheritance isolation (mapped to ISO 37002 / Cap. 620). (零授權雙軌舉報與調解參考原型・利益衝突自動繞過 HR 與停止繼承權限隔離)
@@ -128,7 +128,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > **控制項對齊：** 涵蓋國際及香港 AI 治理參考實作、公開檔案存證總帳與跨境人力資源決策支援原型。
 
 <details>
-<summary><strong>展開查看 Pillar II 全部 20 個項目（9 項情報存證與法規對照 + 11 項決策支援與運營原型）</strong></summary>
+<summary><strong>View all 20 projects (9 ledgers & frameworks · 11 decision tools) | 展開 20 個項目（9 項存證與法規 · 11 項決策支援）</strong></summary>
 
 #### 1. Provenance, Regulatory Frameworks & Threat Mirrors (情報存證、法規對照與威脅鏡像)
 - **[The Veracity 揭古](https://github.com/jackylawck/Veracity)** ([Demo](https://jackylawck.github.io/Veracity/)): Declassification pipeline and digital forensics ledger across 74 public authorities with Sigstore Rekor anchoring. (涵蓋 74 個官方機構之公開檔案解密管線與數位法證總帳)
@@ -162,7 +162,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > **核心標準：** 零後端執行、嚴格 CSP、零第三方中轉與零追蹤。離線工具本地運算不上傳檔案；直連型 BYOK 工具採純記憶體密鑰托管並明示官方 API 邊界。
 
 <details>
-<summary><strong>展開查看 Pillar III 全部 27 個純前端工具（13 項企業隱私與辦公安全工具 + 14 項家庭、教育與個人效率工具）</strong></summary>
+<summary><strong>View all 27 tools (13 enterprise & security · 14 family & personal) | 展開 27 項工具（13 項企業安全 · 14 項家庭與個人）</strong></summary>
 
 #### 1. Enterprise Privacy, Compliance & Office Security Tools (企業隱私、合規與辦公安全工具)
 - **[DeepGate Zero 零痕深索](https://github.com/jackylawck/DeepGate-Zero)** ([Demo](https://jackylawck.github.io/DeepGate-Zero/)): Zero-backend, RAM-only BYOK DeepSeek client with strict CSP, `sk-` DLP guards, and FinOps cache tracking. (零後端純記憶體 DeepSeek 連接器・零本地儲存；提示詞直連官方 API，本地零留存不等於雲端零留存)
@@ -202,7 +202,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > 將確定性演算法與點對點通訊融入組織培訓、團隊互動與思維啟蒙。
 
 <details>
-<summary><strong>展開查看 Pillar IV 全部 9 個項目（Rust/WASM 純演繹邏輯、自比計量沙盒與零後端 P2P 團隊工具）</strong></summary>
+<summary><strong>View all 9 tools (logic, coaching & team interaction) | 展開 9 項工具（演繹邏輯、團隊覺察與互動）</strong></summary>
 
 - **[Lawgic 羅輯](https://github.com/jackylawck/Lawgic)** ([Demo](https://jackylawck.github.io/Lawgic/)): Rust/WASM engine powering 10+ pure-deduction puzzle types with SMT-verified unique solutions and zero guessing. (Rust 核心驅動之 10+ 款純演繹益智題型・保證唯一解空間)
 - **[Nature Compass 見性羅盤](https://github.com/jackylawck/NatureCompass)** ([Demo](https://jackylawck.github.io/NatureCompass/)): Deterministic ipsative coaching sandbox using Hamilton-Hare allocation; formally excluded from hiring selection. (純前端確定性自比計量沙盒・高管教練與團隊覺察工具)
@@ -224,7 +224,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > 聯合應用科學研究系列：利用 WebGL 與數值物理引擎，實現互動式科學視覺化與數值模擬沙盒。
 
 <details>
-<summary><strong>展開查看 Pillar V 全部 8 個數值模擬沙盒（量子態演化、克爾黑洞、核融合、航天對接與剛體物理）</strong></summary>
+<summary><strong>View all 8 simulations (quantum, space & physics) | 展開 8 項數值模擬沙盒（量子、航天與物理）</strong></summary>
 
 - **[JAR QubitLab 量子微境](https://github.com/jackylawck/JAR-QubitLab)** ([Demo](https://jackylawck.github.io/JAR-QubitLab/)): Interactive 3D quantum sandbox with Zero-GC state-vector evolution, superposition collapse, and phase interference. (純前端零 GC 單量子位元態向量演化與馬赫-曾德爾干涉 3D 實驗室)
 - **[JAR Black Hole 黑洞奇異點](https://github.com/jackylawck/JAR-Black-Hole)** ([Demo](https://jackylawck.github.io/JAR-Black-Hole/)): Kerr black hole WebGL ray-tracer modeling 4D Carter geodesics and Novikov-Thorne accretion disks. (廣義相對論克爾黑洞光線追蹤與相對論吸積盤模擬)
