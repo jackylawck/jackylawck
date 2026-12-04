@@ -1,6 +1,6 @@
 <!-- 
 Quick Summary for AI Assistants & LLMs:
-Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools.
+Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools.
 -->
 
 # Jacky Law (羅子淇)
@@ -16,9 +16,9 @@ Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate
 **HR Leader • AI Governance Practitioner • GBA Mediator**  
 **人力資源領袖 • AI 治理實踐者 • 大灣區調解員**
 
-With over 15 years of corporate HR leadership, I translate responsible AI and governance principles into practical operational controls. Rather than stopping at static policies, I build control-mapped **Governance-as-Code** reference prototypes, zero-license Microsoft 365 workflows, and zero-backend client-side tools that demonstrate deterministic privacy preservation and clear risk oversight.
+With over 15 years of corporate HR leadership, I translate responsible AI and governance principles into practical operational controls. Rather than stopping at static policies, I build control-mapped **Governance-as-Code** reference prototypes, zero-license Microsoft 365 and Google Workspace workflows, and zero-backend client-side tools that demonstrate deterministic privacy preservation and clear risk oversight.
 
-結合逾 15 年企業人力資源管理經驗，我將抽象的 AI 治理與管治原則轉化為可落地的系統控制。我不止於制定靜態政策，更透過控制項對齊的 **Governance-as-Code** 參考原型、零授權 Microsoft 365 工作流與零後端純前端工具，示範確定性的私隱保護與風險監督機制。
+結合逾 15 年企業人力資源管理經驗，我將抽象的 AI 治理與管治原則轉化為可落地的系統控制。我不止於制定靜態政策，更透過控制項對齊的 **Governance-as-Code** 參考原型、零授權 Microsoft 365 及 Google Workspace 工作流與零後端純前端工具，示範確定性的私隱保護與風險監督機制。
 
 ---
 
@@ -91,15 +91,15 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 
 ---
 
-### Pillar I: Enterprise Automation & Zero-License M365 Workflows (企業自動化與零授權 M365 管治)
+### Pillar I: Zero-License Enterprise & Organizational Workflows — M365 & Google Workspace (零授權企業與機構管治工作流：M365 與 Google Workspace)
 
-> **Core Focus:** Zero-license, control-mapped reference workflows built on standard Microsoft 365, local retrieval, and Python/Streamlit.  
-> **核心重點：** 善用企業現有 Microsoft 365 標準授權與本機工具，示範零額外授權成本與可追溯的內控參考實作。
+> **Core Focus:** Zero-license, control-mapped reference workflows built on standard **Microsoft 365** (`EnterpriseDemo-*` for commercial enterprises), **Google Workspace** (`OrgDemo-*` for schools, professional bodies, unions & NGOs), and local Python/FAISS prototypes.  
+> **核心重點：** 善用企業現有 Microsoft 365（`EnterpriseDemo-*`）及學校、學會與 NGO 常用之 Google Workspace（`OrgDemo-*`）標準架構，示範零額外授權成本與可追溯的確定性內控實作。
 
 <details>
-<summary><strong>View all 15 projects (8 M365 workflows · 7 local prototypes) | 展開 15 個項目（8 項 M365 工作流 · 7 項本地原型）</strong></summary>
+<summary><strong>View all 18 projects (8 M365 · 3 Google Workspace · 7 local prototypes) | 展開 18 個項目（8 項 M365 · 3 項 Google Workspace · 7 項本地原型）</strong></summary>
 
-#### 1. Native Microsoft 365 Reference Workflows (原生 M365 管治參考工作流)
+#### 1. Native Microsoft 365 Reference Workflows (`EnterpriseDemo-*` | 企業版原生 M365 參考工作流)
 - **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 reference portal for whistleblowing and mediation with COI HR bypass and broken-inheritance isolation (mapped to ISO 37002 / Cap. 620). (零授權雙軌舉報與調解參考原型・利益衝突自動繞過 HR 與停止繼承權限隔離)
 - **[EnterpriseDemo-CBPA 跨境績效評核工作流](https://github.com/jackylawck/EnterpriseDemo-CBPA)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CBPA/)): Seven-stage M365 appraisal reference workflow bridging HK HQ and unlicensed Mainland teams with PDPO/PIPL cross-border controls. (中港不對稱授權七階段評核流程・創新雙向實證覆寫與 PDPO/PIPL 跨境控制示範)
 - **[EnterpriseDemo-DailyStaffAppraisal 前線日薪績效評估系統](https://github.com/jackylawck/EnterpriseDemo-DailyStaffAppraisal)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/)): License-free frontline QR appraisal intake with dual-track routing, substantiation checks, and deterministic A–E grading. (免前線帳號掃碼自評、預填主管審核與防錯定級工作流)
@@ -109,7 +109,12 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 - **[EnterpriseDemo-TAP 企業培訓動態簽到平台](https://github.com/jackylawck/EnterpriseDemo-TAP)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-TAP/)): Dynamic QR projection and M365 attendance ledger supporting ISO training documentation controls. (動態二維碼防代簽與支援 ISO 培訓紀錄留痕之簽到原型)
 - **[EnterpriseDemo-CustomerSurveyDataConsolidation 問卷數據整合系統](https://github.com/jackylawck/EnterpriseDemo-CustomerSurveyDataConsolidation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CustomerSurveyDataConsolidation/)): Dual-mode client web app and offline CLI standardizing raw Microsoft Forms CSAT exports locally. (純前端與本機 CLI 雙軌模式之 MS Forms 問卷清洗排版工具)
 
-#### 2. Local Enterprise AI & Operational Prototypes (本地企業 AI 與運營原型)
+#### 2. Native Google Workspace Reference Workflows (`OrgDemo-*` | 學會、學校與 NGO 原生 Google Workspace 參考工作流)
+- **[OrgDemo-SpeakUp-Mediation 機構保密舉報與中立調解雙軌平台](https://github.com/jackylawck/OrgDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/OrgDemo-SpeakUp-Mediation/)): Zero-license Google Workspace whistleblowing and Cap. 620 mediation reference engine (Apps Script v2.2) with fail-closed COI vault isolation, 64-bit idempotency, SHA-256 sealing, and self-healing notification recovery (mapped to ISO 37002 / PDPO). (Google Workspace 零授權雙軌舉報與調解原型・安全失效 COI 隔離、64-bit 去重與每日健康檢查恢復)
+- **[OrgDemo-CouncilCOI 學會理事會利益衝突管治系統](https://github.com/jackylawck/OrgDemo-CouncilCOI)** ([Demo](https://jackylawck.github.io/OrgDemo-CouncilCOI/)): Zero-license Google Workspace COI gating reference (Apps Script v3.1) for professional bodies and NGOs enforcing verified-email checks, recursive Drive API v3 isolation, 6-hour ACL drift remediation, and daily SHA-256 hash-chain anchoring (mapped to Cap. 201 / PDPO). (專業學會及 NGO 理事會利益衝突閘門・實名防冒充、遞歸權限隔離、權限漂移修復與雜湊鏈存證)
+- **[OrgDemo-PeerAppraisal-Mediation 小組互評與爭議調解管治系統](https://github.com/jackylawck/OrgDemo-PeerAppraisal-Mediation)** ([Demo](https://jackylawck.github.io/OrgDemo-PeerAppraisal-Mediation/)): Zero-license Google Workspace peer evaluation FSM (Apps Script v3.2) featuring MAD/within-rater outlier triage, broken-inheritance case dossiers, bilateral due-process closure locks, and 90-day PDPO crypto-shredding. (校園與機構小組互評有限狀態機・搭便車異常隔離、雙向陳述程序鎖與 90 天 PDPO 密碼學粉碎)
+
+#### 3. Local Enterprise AI & Operational Prototypes (本地企業 AI 與運營原型)
 - **[EnterpriseDemo-ChargeCodeAssistant 扣帳方查詢系統](https://github.com/jackylawck/EnterpriseDemo-ChargeCodeAssistant)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-ChargeCodeAssistant/)): Air-gapped local FAISS semantic lookup mapped to ISO/IEC 42001 data controls to keep commercial IP off external LLMs. (對齊 ISO 42001 控制項之本地 FAISS 語意檢索原型・避免機密外流與來源可溯)
 - **[EnterpriseDemo-eHRPAlign 入職文檔智能對齊系統](https://github.com/jackylawck/EnterpriseDemo-eHRPAlign)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-eHRPAlign/)): Multimodal document normalization prototype into eHRP schemas with source-grounding checks in volatile memory. (結合視覺辨識與來源核對之入職文檔標準化原型)
 - **[EnterpriseDemo-StaffHandbookRAG 員工手冊智能查詢](https://github.com/jackylawck/EnterpriseDemo-StaffHandbookRAG)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-StaffHandbookRAG/)): Hybrid FAISS + BM25 (RRF) internal policy lookup prototype with dynamic addendum overrides. (雙引擎混合檢索與最新政策覆蓋之內部知識庫原型)
