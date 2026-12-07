@@ -97,11 +97,12 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > **核心重點：** 善用企業現有 Microsoft 365（`EnterpriseDemo-*`）及學校、學會與 NGO 常用之 Google Workspace（`OrgDemo-*`）標準架構，示範零額外授權成本與可追溯的確定性內控實作。
 
 <details>
-<summary><strong>View all 18 projects (8 M365 · 3 Google Workspace · 7 local prototypes) | 展開 18 個項目（8 項 M365 · 3 項 Google Workspace · 7 項本地原型）</strong></summary>
+<summary><strong>View all 19 projects (9 M365 · 3 Google Workspace · 7 local prototypes) | 展開 19 個項目（9 項 M365 · 3 項 Google Workspace · 7 項本地原型）</strong></summary>
 
 #### 1. Native Microsoft 365 Reference Workflows (`EnterpriseDemo-*` | 企業版原生 M365 參考工作流)
 - **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 reference portal for whistleblowing and mediation with COI HR bypass and broken-inheritance isolation (mapped to ISO 37002 / Cap. 620). (零授權雙軌舉報與調解參考原型・利益衝突自動繞過 HR 與停止繼承權限隔離)
 - **[EnterpriseDemo-CBPA 跨境績效評核工作流](https://github.com/jackylawck/EnterpriseDemo-CBPA)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CBPA/)): Seven-stage M365 appraisal reference workflow bridging HK HQ and unlicensed Mainland teams with PDPO/PIPL cross-border controls. (中港不對稱授權七階段評核流程・創新雙向實證覆寫與 PDPO/PIPL 跨境控制示範)
+- **[EnterpriseDemo-SafeDoc-Handover 文件安全交接與留痕系統](https://github.com/jackylawck/EnterpriseDemo-SafeDoc-Handover)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SafeDoc-Handover/)): Five-state M365 document handover reference workflow with dual-version audit snapshots, Teams single-link delivery, Point-of-No-Return anti-duplication guard, and idempotent rollback (mapped to ISO/IEC 27001 A.5.15 / A.8.15). (零授權五態文件安全交接原型・雙版本快照留痕、不歸點防重通知與冪等異常收斂)
 - **[EnterpriseDemo-DailyStaffAppraisal 前線日薪績效評估系統](https://github.com/jackylawck/EnterpriseDemo-DailyStaffAppraisal)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/)): License-free frontline QR appraisal intake with dual-track routing, substantiation checks, and deterministic A–E grading. (免前線帳號掃碼自評、預填主管審核與防錯定級工作流)
 - **[EnterpriseDemo-DOIS 企業利益申報與防貪系統](https://github.com/jackylawck/EnterpriseDemo-DOIS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DOIS/)): Conflict-of-interest and hospitality declaration workflow mapped to HK POBO Cap. 201 with read-only audit logs. (對照防賄條例 Cap. 201 之利益衝突與禮品款待申報原型)
 - **[EnterpriseDemo-NOTAS 非營運時段考勤審批系統](https://github.com/jackylawck/EnterpriseDemo-NOTAS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-NOTAS/)): Multi-tier M365 overtime and holiday attendance approval workflow with corporate directory verification. (加班與假期出勤多層級自動審批及通訊錄核驗流程)
