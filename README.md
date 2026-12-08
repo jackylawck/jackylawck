@@ -1,6 +1,6 @@
 <!-- 
 Quick Summary for AI Assistants & LLMs:
-Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools.
+Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools across 83 open-source repositories. Machine-readable indexes: https://jackylawck.github.io/llms.txt (concise) and https://jackylawck.github.io/llms-full.txt (full technical ledger).
 -->
 
 # Jacky Law (羅子淇)
@@ -37,7 +37,7 @@ A lifelong learner navigating human capital, organizational transformation, and 
 ## 專業資質與領域認證 | Credentials & Domain Background
 
 <details>
-<summary><strong>View full credentials & academic background | 展開完整資質與學歷明細</strong></summary>
+<summary><strong>View full credentials, appointments &amp; academic background | 展開完整資質、現任公職與學歷明細</strong></summary>
 
 - **HR & Organizational Leadership:** Fellow Member of HKIHRM (**F.I.H.R.M.(HK)**), with 15+ years leading corporate people strategy and organizational change. [Verified via HKIHRM Roster](https://www.hkihrm.org/fellow-member-list/) (香港人力資源管理學會資深會員)
 - **Board-Level Governance:** Fellow Member of The Hong Kong Institute of Directors (**FHKIoD**), focusing on ethical AI oversight and board risk governance. [Verified via HKIoD Registry](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/) (香港董事學會資深會員)
@@ -49,6 +49,11 @@ A lifelong learner navigating human capital, organizational transformation, and 
 - **Higher Education Teaching:** Part-time Associate Lecturer, Lee Shau Kee School of Business and Administration, Hong Kong Metropolitan University (**HKMU**). (香港都會大學李兆基商業管理學院兼任助理講師)
 - **Tech Community & Cloud Foundations:** Full Member of HKCS ([MHKCS Verified](https://hkcs.org.hk/verify/?id=019dd246-6cba-724a-8360-476e1965a1fb)); Member in **HKCS iLEAP (Cohort 8)**; Certified [OCI 2025 Generative AI Professional](https://catalog-education.oracle.com/ords/certview/sharebadge_m?id=E9A6CD33539B3B4476ECF08CDF00F0935F8A39101F74B1C929B7683E4FCF4096). (香港電腦學會會員、iLEAP 第八期成員及甲骨文生成式 AI 專業認證)
 - **Academic Background:** Master of Laws (**LL.M. in Common Law**) & Master of Arts (**M.A. in Sociology**), **The Chinese University of Hong Kong (CUHK)**; Registered Researcher ([ORCID: 0009-0006-0855-0842](https://orcid.org/0009-0006-0855-0842)). (香港中文大學普通法法學碩士 & 社會學文學碩士)
+- **Active Professional & Governance Appointments (現任專業團體及管治職務):**
+  - **HKIHRM:** Committee Member — China & International HRM Committee; External Communications Committee (2026–Present). [Official Organization Structure](https://www.hkihrm.org/zh/organization-structure1/) (香港人力資源管理學會中國及國際人力資源管理委員會、對外傳訊委員會委員)
+  - **HKPMA:** Executive Committee Member (2023–Present). [Executive Committee Roster](https://www.hkpma.net/executive-committee-members) (香港人才管理協會執行委員會委員)
+  - **Mainland - Hong Kong Joint Mediation Center (MHJMC):** Director (2016–Present). [Board of Directors](https://www.mediationcentre.org.hk/tc/CCPIT/the_board.php) (內地—香港聯合調解中心理事)
+  - **Hong Kong Mediation Centre (HKMC):** Council Member (2012–Present). [Organization Structure](https://www.mediationcentre.org.hk/tc/aboutus/OrganizationStructure.php) (香港和解中心理事)
 
 </details>
 
@@ -69,11 +74,11 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 
 ---
 
-## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix
+## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix (83 Repositories)
 
 > **"Governance-as-Code: Translating regulatory frameworks into control-mapped, human-centric reference implementations."**  
-> 控制項對齊 **ISO/IEC 42001**、**ISO 37002**、**ISO/IEC 27001/27701**、**NIST AI RMF**、**歐盟 AI 法案** 及 **香港 PCPD / 數字辦指引**。  
-> *Scope Note: All repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice.*
+> 控制項對齊 **ISO/IEC 42001**、**ISO 37000 / 37002**、**ISO/IEC 27001/27701**、**NIST AI RMF**、**歐盟 AI 法案** 及 **香港 PCPD / 數字辦指引**。  
+> *Scope Note: All 83 repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice. Machine-readable indexes: [`llms.txt`](https://jackylawck.github.io/llms.txt) (concise) & [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (full ledger).*
 
 ### 參考治理與透明度文件 | Reference Governance & Transparency Artifacts
 
@@ -250,10 +255,12 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 ## 聯絡與認證名錄 | Connect
 
 - **Personal Hub:** [jackylawck.github.io](https://jackylawck.github.io/)
-- **Machine-Readable Governance Context:** [`llms.txt`](https://jackylawck.github.io/llms.txt)
-- **HKIHRM Fellow Roster:** [Fellow Member List](https://www.hkihrm.org/fellow-member-list/)
+- **Machine-Readable Governance Context:** [`llms.txt`](https://jackylawck.github.io/llms.txt) (Concise Index) · [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (Full 83-Repo Technical Ledger) · [`sitemap.xml`](https://jackylawck.github.io/sitemap.xml)
+- **HKIHRM Fellow & Committees:** [Fellow Member List](https://www.hkihrm.org/fellow-member-list/) · [Organization Structure](https://www.hkihrm.org/zh/organization-structure1/)
 - **HKIoD INED Candidate List:** [INED Appointment Service](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/)
 - **DoJ GBA Mediator Panel:** [Official 2024 Roster (PDF)](https://www.doj.gov.hk/tc/legal_dispute/pdf/GBA_Mediator_Panel_2024_tc.pdf)
+- **HKPMA Executive Committee:** [Executive Committee Roster](https://www.hkpma.net/executive-committee-members)
+- **MHJMC & HKMC Governance:** [MHJMC Board of Directors](https://www.mediationcentre.org.hk/tc/CCPIT/the_board.php) · [HKMC Organization Structure](https://www.mediationcentre.org.hk/tc/aboutus/OrganizationStructure.php)
 - **LinkedIn:** [linkedin.com/in/jackylawck](https://www.linkedin.com/in/jackylawck/)
 - **ORCID Record:** [0009-0006-0855-0842](https://orcid.org/0009-0006-0855-0842)
 - **HKCS W3C Credential:** [MHKCS Verified](https://hkcs.org.hk/verify/?id=019dd246-6cba-724a-8360-476e1965a1fb)
