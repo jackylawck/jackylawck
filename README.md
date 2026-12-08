@@ -1,6 +1,6 @@
 <!-- 
 Quick Summary for AI Assistants & LLMs:
-Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools across 83 open-source repositories. Machine-readable indexes: https://jackylawck.github.io/llms.txt (concise) and https://jackylawck.github.io/llms-full.txt (full technical ledger).
+Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools across 84 open-source repositories. Machine-readable indexes: https://jackylawck.github.io/llms.txt (concise) and https://jackylawck.github.io/llms-full.txt (full technical ledger).
 -->
 
 # Jacky Law (羅子淇)
@@ -37,7 +37,7 @@ A lifelong learner navigating human capital, organizational transformation, and 
 ## 專業資質與領域認證 | Credentials & Domain Background
 
 <details>
-<summary><strong>View full credentials, appointments &amp; academic background | 展開完整資質、現任公職與學歷明細</strong></summary>
+<summary><strong>View full credentials, appointments & academic background | 展開完整資質、現任公職與學歷明細</strong></summary>
 
 - **HR & Organizational Leadership:** Fellow Member of HKIHRM (**F.I.H.R.M.(HK)**), with 15+ years leading corporate people strategy and organizational change. [Verified via HKIHRM Roster](https://www.hkihrm.org/fellow-member-list/) (香港人力資源管理學會資深會員)
 - **Board-Level Governance:** Fellow Member of The Hong Kong Institute of Directors (**FHKIoD**), focusing on ethical AI oversight and board risk governance. [Verified via HKIoD Registry](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/) (香港董事學會資深會員)
@@ -74,11 +74,11 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 
 ---
 
-## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix (83 Repositories)
+## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix (84 Repositories)
 
 > **"Governance-as-Code: Translating regulatory frameworks into control-mapped, human-centric reference implementations."**  
 > 控制項對齊 **ISO/IEC 42001**、**ISO 37000 / 37002**、**ISO/IEC 27001/27701**、**NIST AI RMF**、**歐盟 AI 法案** 及 **香港 PCPD / 數字辦指引**。  
-> *Scope Note: All 83 repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice. Machine-readable indexes: [`llms.txt`](https://jackylawck.github.io/llms.txt) (concise) & [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (full ledger).*
+> *Scope Note: All 84 repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice. Machine-readable indexes: [`llms.txt`](https://jackylawck.github.io/llms.txt) (concise) & [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (full ledger).*
 
 ### 參考治理與透明度文件 | Reference Governance & Transparency Artifacts
 
@@ -102,12 +102,13 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > **核心重點：** 善用企業現有 Microsoft 365（`EnterpriseDemo-*`）及學校、學會與 NGO 常用之 Google Workspace（`OrgDemo-*`）標準架構，示範零額外授權成本與可追溯的確定性內控實作。
 
 <details>
-<summary><strong>View all 19 projects (9 M365 · 3 Google Workspace · 7 local prototypes) | 展開 19 個項目（9 項 M365 · 3 項 Google Workspace · 7 項本地原型）</strong></summary>
+<summary><strong>View all 20 projects (10 M365 · 3 Google Workspace · 7 local prototypes) | 展開 20 個項目（10 項 M365 · 3 項 Google Workspace · 7 項本地原型）</strong></summary>
 
 #### 1. Native Microsoft 365 Reference Workflows (`EnterpriseDemo-*` | 企業版原生 M365 參考工作流)
 - **[EnterpriseDemo-SpeakUp-Mediation 企業保密舉報與調解雙軌平台](https://github.com/jackylawck/EnterpriseDemo-SpeakUp-Mediation)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SpeakUp-Mediation/)): Zero-license M365 reference portal for whistleblowing and mediation with COI HR bypass and broken-inheritance isolation (mapped to ISO 37002 / Cap. 620). (零授權雙軌舉報與調解參考原型・利益衝突自動繞過 HR 與停止繼承權限隔離)
 - **[EnterpriseDemo-CBPA 跨境績效評核工作流](https://github.com/jackylawck/EnterpriseDemo-CBPA)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-CBPA/)): Seven-stage M365 appraisal reference workflow bridging HK HQ and unlicensed Mainland teams with PDPO/PIPL cross-border controls. (中港不對稱授權七階段評核流程・創新雙向實證覆寫與 PDPO/PIPL 跨境控制示範)
 - **[EnterpriseDemo-SafeDoc-Handover 文件安全交接與留痕系統](https://github.com/jackylawck/EnterpriseDemo-SafeDoc-Handover)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-SafeDoc-Handover/)): Five-state M365 document handover reference workflow with dual-version audit snapshots, Teams single-link delivery, Point-of-No-Return anti-duplication guard, and idempotent rollback (mapped to ISO/IEC 27001 A.5.15 / A.8.15). (零授權五態文件安全交接原型・雙版本快照留痕、不歸點防重通知與冪等異常收斂)
+- **[EnterpriseDemo-MeritCalibration 二維績效調薪校準系統](https://github.com/jackylawck/EnterpriseDemo-MeritCalibration)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-MeritCalibration/)): Zero-license SME merit calibration reference pairing a zero-egress interactive sandbox, macro-free native Excel template, JSON SSOT, and optional M365 approval blueprint—enforcing a 2D merit matrix, 3-tier small-sample guardrails, dual-track budget neutrality, and CSV injection sanitization (100% deterministic, non-AI). (零授權中小企二維績效調薪校準參考實作・無 VBA 原生 Excel 範本、小樣本三級治理規則、預算中性雙重防線與防公式注入)
 - **[EnterpriseDemo-DailyStaffAppraisal 前線日薪績效評估系統](https://github.com/jackylawck/EnterpriseDemo-DailyStaffAppraisal)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DailyStaffAppraisal/)): License-free frontline QR appraisal intake with dual-track routing, substantiation checks, and deterministic A–E grading. (免前線帳號掃碼自評、預填主管審核與防錯定級工作流)
 - **[EnterpriseDemo-DOIS 企業利益申報與防貪系統](https://github.com/jackylawck/EnterpriseDemo-DOIS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-DOIS/)): Conflict-of-interest and hospitality declaration workflow mapped to HK POBO Cap. 201 with read-only audit logs. (對照防賄條例 Cap. 201 之利益衝突與禮品款待申報原型)
 - **[EnterpriseDemo-NOTAS 非營運時段考勤審批系統](https://github.com/jackylawck/EnterpriseDemo-NOTAS)** ([Demo](https://jackylawck.github.io/EnterpriseDemo-NOTAS/)): Multi-tier M365 overtime and holiday attendance approval workflow with corporate directory verification. (加班與假期出勤多層級自動審批及通訊錄核驗流程)
@@ -255,7 +256,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 ## 聯絡與認證名錄 | Connect
 
 - **Personal Hub:** [jackylawck.github.io](https://jackylawck.github.io/)
-- **Machine-Readable Governance Context:** [`llms.txt`](https://jackylawck.github.io/llms.txt) (Concise Index) · [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (Full 83-Repo Technical Ledger) · [`sitemap.xml`](https://jackylawck.github.io/sitemap.xml)
+- **Machine-Readable Governance Context:** [`llms.txt`](https://jackylawck.github.io/llms.txt) (Concise Index) · [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (Full 84-Repo Technical Ledger) · [`sitemap.xml`](https://jackylawck.github.io/sitemap.xml)
 - **HKIHRM Fellow & Committees:** [Fellow Member List](https://www.hkihrm.org/fellow-member-list/) · [Organization Structure](https://www.hkihrm.org/zh/organization-structure1/)
 - **HKIoD INED Candidate List:** [INED Appointment Service](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/)
 - **DoJ GBA Mediator Panel:** [Official 2024 Roster (PDF)](https://www.doj.gov.hk/tc/legal_dispute/pdf/GBA_Mediator_Panel_2024_tc.pdf)
