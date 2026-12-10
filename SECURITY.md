@@ -1,36 +1,43 @@
 # Security Policy & Coordinated Vulnerability Disclosure (CVD)
 
-> **Control-Mapping & Scope Disclosure:** Maintained as a reference security and disclosure baseline mapped to **ISO/IEC 27001:2022** (Controls A.5.24–A.5.28, A.8.8, A.8.10), **ISO/IEC 27701** (2019 Annex A.7.4 / 2025 Privacy by Design and Default controls), **ISO/IEC 42001:2023** (Control A.8.4), **IAPP AIGP Domains III & IV**, and the **OWASP Top 10 for LLM Applications**.  
-> *Scope Note: All repositories maintained under `github.com/jackylawck` are control-mapped open-source reference prototypes and client-side tools. References to ISO standards and statutory provisions denote technical control alignment only and do not constitute formal organizational ISO certification or legal advice.*
+> **Control-Mapping & Scope Disclosure:** Maintained as a portfolio-wide reference security and disclosure baseline mapped to **ISO/IEC 27001:2022** (Controls A.5.15, A.5.24–A.5.28, A.8.8, A.8.10, A.8.15), **ISO/IEC 27701** (2019 Annex A.7.4 / 2025 Privacy by Design and Default controls), **ISO/IEC 42001:2023** (Control A.8.4), **ISO 37002**, **IAPP AIGP Domains III & IV**, and the **OWASP Top 10 (Web & LLM Applications)**.  
+> *Scope Note: All repositories maintained under `github.com/jackylawck` are control-mapped open-source reference implementations and client-side tools. References to ISO standards and statutory provisions denote technical control alignment only and do not constitute formal organizational ISO certification or legal advice.*
+
+- **Baseline Version:** `v2.1.0` | **Last Reviewed:** `2026-12-10`
+- **Portfolio Scope:** **84 open-source repositories** indexed via [`llms.txt`](https://jackylawck.github.io/llms.txt) (Concise Index), [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (Full Technical Ledger), and [`sitemap.xml`](https://jackylawck.github.io/sitemap.xml)
+- **Maintainer & PGP Identity:** Jacky Law (羅子淇) | GPG Key ID `FFA3E47793F1CA32` ([keybase.io/jackylawck](https://keybase.io/jackylawck))
 
 ---
 
-## 1. Tiered Privacy Architecture & Retention Boundaries
+## 1. Four-Tier Privacy Architecture, Retention & Hosting Boundaries
 
-To maintain consistency across `MODEL_CARD.md`, `docs/DATA_LINEAGE.md`, and `docs/LIFECYCLE_MANAGEMENT.md`, security and data-retention guarantees are strictly partitioned into four architectural tiers:
+To maintain strict consistency across [`MODEL_CARD.md`](./MODEL_CARD.md), [`docs/DATA_LINEAGE.md`](./docs/DATA_LINEAGE.md), and [`docs/LIFECYCLE_MANAGEMENT.md`](./docs/LIFECYCLE_MANAGEMENT.md), security and data-retention controls are partitioned into four architectural tiers:
 
 - **Tier 1 — Zero-Backend Offline & Local-Only Client Tools:**
-  - *Volatile In-Memory Tools* (e.g., *SlimVid*, *Prompt-Off*, *ClauseDiff*, *VeriZh*, *SpeakFlow* audio VAD, *Laboris*): Process inputs strictly within browser runtime memory under strict Content Security Policies (`default-src 'none'` or `'self'`). Closing the tab or terminating the worker immediately purges session state.
+  - *Volatile In-Memory Tools & Sandboxes* (e.g., *SlimVid*, *Prompt-Off*, *ClauseDiff*, *VeriZh*, *SpeakFlow* audio VAD, *Laboris*, *EnterpriseDemo-MeritCalibration* sandbox & macro-free `.xlsx`): Process inputs strictly within browser runtime memory or offline spreadsheets under strict Content Security Policies (`default-src 'none'` or `'self'`, `connect-src 'none'`), with CSV formula-injection sanitization where exports apply. Closing the tab or terminating the worker immediately purges session state.
   - *Local-First Browser Storage PWAs* (e.g., *KidsPrepDictate*, *PauseWell*, *LeaveWell*, *ScanSign*): Persist user-initiated progress or encrypted vaults exclusively inside user-controlled local browser storage (`localStorage` / `sessionStorage`) using native Web Crypto APIs (`crypto.subtle` — PBKDF2, AES-GCM-256, ECDSA P-256, SHA-256), with zero remote synchronization or server uploads.
 - **Tier 2 — Zero-Relay BYOK Client Connectors (*DeepGate-Zero*):**
   - Static, zero-dependency frontend enforcing private JS closure key custody (no `localStorage`, `sessionStorage`, `IndexedDB`, Cookies, or Service Worker caches), `bfcache` disabled, 15-minute idle auto-wipe, strict `default-src 'none'` CSP, local plain-text reading (512 KB cap), `sk-` DLP scanning, and active `safety_check` refusal retraction.
   - **Honest Cloud Boundary:** *Local zero-storage does not equal cloud zero-retention.* Prompts and inline plain-text excerpts transit directly from the user's browser to the allowlisted official endpoint (`https://api.deepseek.com`) under the user's own API key and are governed by the upstream provider's Terms of Service and Privacy Policy.
-- **Tier 3 — Customer-Managed M365 Tenant Reference Workflows:**
-  - Reference architectures (e.g., *EnterpriseDemo-SpeakUp-Mediation*, *EnterpriseDemo-CBPA*, *EnterpriseDemo-DailyStaffAppraisal*, *DOIS*, *NOTAS*, *TAP*) execute entirely within the adopting organization's own Microsoft 365 tenant. They embed broken-inheritance SharePoint RBAC isolation (`Boss_Only_Cases`, `7_Archived`), Power Automate `Secure Outputs` log redaction, institutional separation of Cap. 620 mediation records from HR personnel files, and cross-border consent/PIPIA templates. The repository maintainer has zero access to tenant data.
-- **Tier 4 — Local Enterprise RAG & Audit Gateway Prototypes:**
+- **Tier 3 — Customer-Managed Cloud Tenant Workflows (Microsoft 365 & Google Workspace):**
+  - Execute entirely within the adopting organization's own **Microsoft 365** (`EnterpriseDemo-*`) or **Google Workspace** (`OrgDemo-*`) tenant; live production deployments must use organization-owned tenancy (never personal `@gmail.com` or academic sandbox accounts). The repository maintainer has zero access to adopter tenant data.
+  - *Microsoft 365 Reference Controls* (e.g., *SpeakUp-Mediation*, *CBPA*, *SafeDoc-Handover*, *MeritCalibration*, *DailyStaffAppraisal*, *DOIS*, *NOTAS*, *TAP*): Embed broken-inheritance SharePoint RBAC isolation (`Boss_Only_Cases`, `7_Archived`, `Governance_Delivery_Log` with adopter-configured Microsoft Purview retention), dual-version handover snapshots with Point-of-No-Return anti-duplication guards and idempotent rollback, Power Automate `Secure Outputs` log redaction, institutional separation of Cap. 620 mediation records from HR files, and bilingual PICS / cross-border transfer consent and PIPIA templates.
+  - *Google Workspace Reference Controls* (e.g., *OrgDemo-SpeakUp-Mediation*, *OrgDemo-CouncilCOI*, *OrgDemo-PeerAppraisal-Mediation*): Enforce fail-closed `VERIFIED` email checks and COI regex vaulting (`Supervisory_Board_Only_Cases`), `LockService` + `SpreadsheetApp.flush()` atomic commits, Drive API v3 recursive `PRIVATE` folder isolation with 6-hour automated ACL drift remediation, bilateral *Audi Alteram Partem* closure locks, 90-day PDPO redaction with Drive v3 permanent deletion and `TERM_HMAC_KEY` crypto-shredding, and daily out-of-band SHA-256 hash-chain anchoring (*tamper-evident* rather than *tamper-proof* against malicious global tenant administrators).
+- **Tier 4 — Local Enterprise RAG & MCP Audit Gateways:**
   - Local retrieval and gateway prototypes (e.g., *EnterpriseDemo-ChargeCodeAssistant*, *EnterpriseDemo-StaffHandbookRAG*, *EnterpriseDemo-eHRPAlign*, *mcd-privacy-audit-gateway*, *hk-employment-ordinance*) operate via air-gapped local FAISS/BM25 embeddings, volatile-memory document normalization, or organization-hosted Azure SHA-256 hash-chained audit logs with runtime PII sanitization.
-- **Zero Remote Telemetry & Cryptographic Integrity:** Static hubs and tools deploy zero tracking cookies, analytics beacons, or external logging databases. Release provenance is anchored via GPG commit signatures (Key ID `FFA3E47793F1CA32`), Keybase cross-platform proofs, and Sigstore keyless Rekor attestations where configured (e.g., *Veracity*, *Veritas*).
-- **Regulatory Control Mapping:** Informed by the **Hong Kong PDPO (Cap. 486)**, **PRC PIPL** (including cross-border HR controls where applicable), **EU GDPR Articles 5 & 25**, and the **Hong Kong PCPD Model Personal Data Protection Framework (2024)**.
+- **Static Hosting HTTP Header Boundary:** GitHub Pages does not support custom HTTP response headers (such as `Content-Security-Policy: frame-ancestors`, `Permissions-Policy`, or custom `HSTS` flags). Interactive demos enforce strict `<meta>` CSP directives and zero third-party network requests; organizations self-hosting internally should apply full HTTP security headers at the reverse-proxy layer.
+- **Zero Remote Telemetry & Cryptographic Integrity:** Static hubs and client tools deploy zero tracking cookies, analytics beacons, or external logging databases. Release provenance is anchored via GPG commit signatures (Key ID `FFA3E47793F1CA32`), Keybase cross-platform proofs, and Sigstore keyless Rekor attestations where configured (e.g., *Veracity*, *Veritas*).
+- **Regulatory Control Mapping:** Informed by the **Hong Kong PDPO (Cap. 486)**, **PRC PIPL** (including CAC 2024 Art. 5(2) cross-border HR controls where applicable), **EU GDPR Articles 5 & 25**, and the **Hong Kong PCPD Model Personal Data Protection Framework (2024)**.
 
 ---
 
 ## 2. Supported Versions
 
-Security maintenance tracks the `main` branch across the five canonical portfolio pillars synchronized with `llms.txt` and `sitemap.xml`:
+Security maintenance tracks the `main` branch across the five canonical portfolio pillars synchronized with `llms.txt`, `llms-full.txt`, and `sitemap.xml` (84 repositories):
 
 | Portfolio Pillar | Representative Repositories | Release Branch | Security Support Status |
 | :--- | :--- | :---: | :--- |
-| **Pillar I: Enterprise Automation & Zero-License M365 Workflows** | *SpeakUp-Mediation, CBPA, DailyStaffAppraisal, DOIS, NOTAS, SiteworksSafetyChecklist, TAP, ChargeCodeAssistant, StaffHandbookRAG* | `main` | Actively Maintained (Best-Effort) |
+| **Pillar I: Zero-License Enterprise & Organizational Workflows (M365 & Google Workspace)** | *EnterpriseDemo-SpeakUp-Mediation, CBPA, SafeDoc-Handover, MeritCalibration, DailyStaffAppraisal, DOIS, NOTAS, TAP, ChargeCodeAssistant, StaffHandbookRAG; OrgDemo-SpeakUp-Mediation, OrgDemo-CouncilCOI, OrgDemo-PeerAppraisal-Mediation* | `main` | Actively Maintained (Best-Effort) |
 | **Pillar II: AI Governance, Regulatory Ledgers & Decision Support** | *Veracity, Veritas, Veil, mcd-privacy-audit-gateway, euAIact-faq, PCPD/HK-DPO Sandboxes, Talentbridge, Laboris, TalentScout* | `main` | Actively Maintained (Best-Effort) |
 | **Pillar III: Zero-Trust & Privacy-by-Design Client Tools** | *DeepGate-Zero, Prompt-Off, ClauseDiff, ScanSign, VeriZh, SlimVid, SpeakFlow, KidsPrepDictate, LeaveWell, PauseWell, Safe-Off* | `main` | Actively Maintained (Best-Effort) |
 | **Pillar IV: Organizational Agility, P2P & Cognitive Tools** | *Lawgic, NatureCompass, Spatial-Deductive-Reasoning-Test, DISC-Assessment, SocialTag, BX-Score-Keeper* | `main` | Actively Maintained (Best-Effort) |
@@ -43,12 +50,12 @@ Security maintenance tracks the `main` branch across the five canonical portfoli
 
 Coordinated disclosure is welcomed for verifiable security, privacy, or governance-control defects within repositories owned by `jackylawck`:
 
-- **Cryptographic & Supply-Chain Integrity:** Weak entropy, PBKDF2/AES-GCM/ECDSA implementation flaws, Sigstore/Rekor attestation bypasses, or vendor bundle / dataset SHA-256 checksum mismatches.
-- **Client-Side & CSP Controls:** DOM-based Cross-Site Scripting (XSS), Content Security Policy (CSP) bypasses, `innerHTML` injection sinks, or unintended outbound network requests violating offline zero-upload guarantees.
+- **Cryptographic & Supply-Chain Integrity:** Weak entropy, PBKDF2/AES-GCM/ECDSA implementation flaws, SHA-256 hash-chain verification bugs, Sigstore/Rekor attestation bypasses, or vendor bundle / dataset checksum mismatches.
+- **Client-Side, CSP & Export Sanitization Controls:** DOM-based Cross-Site Scripting (XSS), `<meta>` Content Security Policy (CSP) bypasses, `innerHTML` injection sinks, CSV/spreadsheet formula-injection sanitization bypasses (`= + - @ \t \r`), or unintended outbound network requests violating offline zero-upload guarantees.
 - **BYOK Boundary & State Leakage (*DeepGate-Zero* & Volatile Tools):** Unintended cross-session data persistence (unexpected writes to `localStorage`, `sessionStorage`, `IndexedDB`, or Service Worker caches), `bfcache` state retention, `sk-` DLP scanner bypasses, or requests escaping the allowlisted API endpoint (`https://api.deepseek.com`).
-- **Governance & AI Guardrail Failures:** Prompt-injection bypasses in local RAG prototypes, deterministic rule-engine logic bypasses, or unintended RBAC/COI bypass flaws and unredacted sensitive outputs in M365 reference workflow definitions.
+- **Governance, Workflow & AI Guardrail Failures:** Prompt-injection bypasses in local RAG prototypes, deterministic rule-engine logic bypasses, M365 Power Automate RBAC/COI bypasses, unredacted sensitive outputs, idempotent rollback / Point-of-No-Return defects, or Google Workspace Apps Script / Drive API v3 identity-verification, ACL drift-remediation, and COI vault isolation flaws.
 
-**Out of Scope:** Volumetric DoS/DDoS testing, social engineering, theoretical findings lacking a reproducible Proof-of-Concept (PoC), and vulnerabilities belonging to third-party infrastructure or upstream service providers (including GitHub Pages, Cloudflare, Microsoft 365 cloud infrastructure, or upstream LLM API providers such as DeepSeek).
+**Out of Scope:** Volumetric DoS/DDoS testing, social engineering, theoretical findings lacking a reproducible Proof-of-Concept (PoC), known GitHub Pages static-hosting HTTP header limitations (such as platform-level `frame-ancestors` or `Permissions-Policy`), and vulnerabilities belonging to third-party infrastructure or upstream service providers (including GitHub Pages, Cloudflare, Microsoft 365, Google Workspace / Apps Script cloud infrastructure, or upstream LLM API providers such as DeepSeek).
 
 ---
 
@@ -82,5 +89,15 @@ Good-faith security research conducted in accordance with this policy is conside
 
 - No legal action or law enforcement complaint will be initiated against researchers conducting good-faith, non-destructive testing strictly within the scope defined above.
 - Researchers must avoid privacy violations, data destruction, or service disruption during testing.
-- This safe harbor applies solely to `jackylawck` project assets and does not authorize testing against third-party platforms or upstream providers (including GitHub, Cloudflare, external Microsoft 365 tenants, or upstream LLM API infrastructure).
+- This safe harbor applies solely to `jackylawck` project assets and does not authorize testing against third-party platforms or upstream providers (including GitHub, Cloudflare, external Microsoft 365 tenants, external Google Workspace tenants, or upstream LLM API infrastructure).
 - Public credit will be acknowledged in release notes or advisories upon remediation unless the researcher prefers to remain anonymous.
+
+---
+
+## 7. Companion Portfolio Governance Baselines
+
+- **Model & System Card:** [`MODEL_CARD.md`](./MODEL_CARD.md)
+- **Algorithmic Risk Assessment:** [`docs/RISK_ASSESSMENT.md`](./docs/RISK_ASSESSMENT.md)
+- **Human Oversight & Redress:** [`docs/HUMAN_OVERSIGHT.md`](./docs/HUMAN_OVERSIGHT.md)
+- **Lifecycle & Change Control:** [`docs/LIFECYCLE_MANAGEMENT.md`](./docs/LIFECYCLE_MANAGEMENT.md)
+- **Data Lineage & Retention:** [`docs/DATA_LINEAGE.md`](./docs/DATA_LINEAGE.md)
