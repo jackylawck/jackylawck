@@ -6,23 +6,27 @@ on:
   pull_request:
     branches: [ "main" ]
   schedule:
-    - cron: '0 3 * * 0,3' # 每週三、日 UTC 03:00 (香港時間 11:00)
+    - cron: '17 3 * * 0,3' # 每週三、日 UTC 03:17（香港時間 11:17，避開整點排程高峰）
+  workflow_dispatch:
 
-permissions:
-  security-events: write
-  packages: read
-  actions: read
-  contents: read
+# 預設零權限，於 Job 層級按最小權限原則授權
+permissions: {}
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  # 僅在 PR 連續推送時取消舊執行，避免中斷 main 分支或排程的完整 SARIF 上傳
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   analyze:
     name: Analyze (${{ matrix.language }})
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
+    permissions:
+      security-events: write
+      actions: read
+      contents: read
+
     strategy:
       fail-fast: false
       matrix:
@@ -44,7 +48,9 @@ jobs:
           egress-policy: audit
 
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v4
