@@ -4,9 +4,8 @@ on:
   pull_request:
     branches: [ "main" ]
 
-permissions:
-  contents: read
-  pull-requests: write
+# 預設零權限，於 Job 層級按最小權限原則授權
+permissions: {}
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -15,6 +14,11 @@ concurrency:
 jobs:
   dependency-review:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
+
     steps:
       - name: Harden Runner (Audit Mode)
         uses: step-security/harden-runner@v2
@@ -22,23 +26,41 @@ jobs:
           egress-policy: audit
 
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
 
       - name: Dependency Review
-        uses: actions/dependency-review-action@v4
+        id: dependency-review
+        uses: actions/dependency-review-action@v5
         with:
-          # 採用精準的 PR 創建者語意判定；非 Dependabot 才在 PR 留言，避開 403 權限陷阱
-          comment-summary-in-pr: ${{ github.event.pull_request.user.login != 'dependabot[bot]' }}
+          # 非 Dependabot 且非外部 Fork PR 才留言，避開唯讀權杖 403 錯誤
+          comment-summary-in-pr: ${{ (github.event.pull_request.user.login != 'dependabot[bot]' && github.event.pull_request.head.repo.full_name == github.repository) && 'always' || 'never' }}
           fail-on-severity: moderate
           deny-licenses: GPL-1.0-or-later, LGPL-2.0-or-later
           retry-on-snapshot-warnings: true
-          sbom-format: spdx
+          show-patched-versions: true
+          show-openssf-scorecard: true
 
-      - name: Upload SBOM as Artifact (Audit Trail)
-        uses: actions/upload-artifact@v4
+      - name: Export Audit Trail (PR Diff Summary & Base SBOM)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_COMMENT: ${{ steps.dependency-review.outputs.comment-content }}
+        run: |
+          mkdir -p audit-artifacts
+          if [ -n "$PR_COMMENT" ]; then
+            printf '%s\n' "$PR_COMMENT" > audit-artifacts/dependency-review-summary.md
+          fi
+          gh api "/repos/${GITHUB_REPOSITORY}/dependency-graph/sbom" \
+            > audit-artifacts/repo-base-sbom.spdx.json \
+            || echo "::warning::Dependency Graph SBOM export unavailable; verify Dependency Graph is enabled."
+
+      - name: Upload Audit Artifacts (90-Day Trail)
+        uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: sbom-dependency-list-${{ github.event.pull_request.head.sha }}
-          path: dependency-review-sbom.spdx
-          if-no-files-found: ignore
+          name: dependency-audit-${{ github.event.pull_request.head.sha }}
+          path: audit-artifacts/
+          if-no-files-found: warn
           retention-days: 90
