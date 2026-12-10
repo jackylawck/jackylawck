@@ -1,26 +1,34 @@
-name: Scorecard supply-chain security
+name: "Scorecard Supply-Chain Security"
 
 on:
   branch_protection_rule:
   schedule:
-    - cron: '18 23 * * 0,2,4' # UTC 23:18 → 香港時間 07:18
+    - cron: '18 23 * * 0,2,4' # 每週日、二、四 UTC 23:18（香港時間週一、三、五 07:18）
   push:
     branches: [ "main" ]
+  workflow_dispatch:
 
-permissions: read-all
+# 預設零權限，於 Job 層級按最小權限原則授權
+permissions: {}
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  # 改為排隊執行，避免中途取消導致 SARIF 上傳或 OIDC 評分發布中斷
+  cancel-in-progress: false
 
 jobs:
   analysis:
     name: Scorecard security analysis
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    if: github.event.repository.default_branch == github.ref_name
+    timeout-minutes: 15
+    if: github.ref_name == github.event.repository.default_branch
     permissions:
+      # 讀取倉庫內容與檢視 CI 工作流狀態之必要唯讀權限
+      contents: read
+      actions: read
+      # 上傳 SARIF 報告至 GitHub Code Scanning
       security-events: write
+      # publish_results: true 透過 OIDC 發布公開評分所需權限
       id-token: write
 
     steps:
@@ -30,7 +38,7 @@ jobs:
           egress-policy: audit
 
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           persist-credentials: false
 
@@ -39,14 +47,16 @@ jobs:
         with:
           results_file: results.sarif
           results_format: sarif
+          # 僅適用於公開倉庫；若複製至私人倉庫請改為 false
           publish_results: true
 
-      - name: Upload Artifact (Audit Trail)
-        uses: actions/upload-artifact@v4
+      - name: Upload Artifact (90-Day Audit Trail)
+        uses: actions/upload-artifact@v7
         with:
           name: scorecard-sarif-${{ github.sha }}
           path: results.sarif
-          retention-days: 5
+          if-no-files-found: error
+          retention-days: 90
 
       - name: Upload to GitHub Code Scanning
         uses: github/codeql-action/upload-sarif@v4
