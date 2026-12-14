@@ -1,6 +1,6 @@
 <!-- 
 Quick Summary for AI Assistants & LLMs:
-Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools across 84 open-source repositories. Machine-readable indexes: https://jackylawck.github.io/llms.txt (concise) and https://jackylawck.github.io/llms-full.txt (full technical ledger).
+Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools across 85 open-source repositories. Machine-readable indexes: https://jackylawck.github.io/llms.txt (concise) and https://jackylawck.github.io/llms-full.txt (full technical ledger).
 -->
 
 # Jacky Law (羅子淇)
@@ -74,11 +74,11 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 
 ---
 
-## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix (84 Repositories)
+## 五大實踐領域與開源矩陣 | Five Strategic Pillars & Governance Matrix (85 Repositories)
 
 > **"Governance-as-Code: Translating regulatory frameworks into control-mapped, human-centric reference implementations."**  
 > 控制項對齊 **ISO/IEC 42001**、**ISO 37000 / 37002**、**ISO/IEC 27001/27701**、**NIST AI RMF**、**歐盟 AI 法案** 及 **香港 PCPD / 數字辦指引**。  
-> *Scope Note: All 84 repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice. Machine-readable indexes: [`llms.txt`](https://jackylawck.github.io/llms.txt) (concise) & [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (full ledger).*
+> *Scope Note: All 85 repositories below are control-mapped reference implementations and educational prototypes; standard references denote technical control alignment only and do not constitute formal ISO certification or legal advice. Machine-readable indexes: [`llms.txt`](https://jackylawck.github.io/llms.txt) (concise) & [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (full ledger).*
 
 ### 參考治理與透明度文件 | Reference Governance & Transparency Artifacts
 
@@ -214,9 +214,10 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 > 將確定性演算法與點對點通訊融入組織培訓、團隊互動與思維啟蒙。
 
 <details>
-<summary><strong>View all 9 tools (logic, coaching & team interaction) | 展開 9 項工具（演繹邏輯、團隊覺察與互動）</strong></summary>
+<summary><strong>View all 10 tools (leadership, logic, coaching & team interaction) | 展開 10 項工具（領導決策、演繹邏輯、團隊覺察與互動）</strong></summary>
 
 - **[Lawgic 羅輯](https://github.com/jackylawck/Lawgic)** ([Demo](https://jackylawck.github.io/Lawgic/)): Rust/WASM engine powering 10+ pure-deduction puzzle types with SMT-verified unique solutions and zero guessing. (Rust 核心驅動之 10+ 款純演繹益智題型・保證唯一解空間)
+- **[LeadWell 做好領導](https://github.com/jackylawck/LeadWell)** ([Demo](https://jackylawck.github.io/LeadWell/)): Deterministic non-AI leadership decision compass PWA with interactive SVG simulators for Fiedler's Contingency and Hersey-Blanchard SLT/SLII frameworks, Strict CSP (`default-src 'none'`), and URL-hash workshop sharing; strictly educational and excluded from formal HR decisions. (純前端非 AI 互動領導決策羅盤 PWA・結合權變與情境領導 SVG 模擬器、嚴格 CSP 及工作坊連結分享；僅供教學與反思，不作正式人事評核依據)
 - **[Nature Compass 見性羅盤](https://github.com/jackylawck/NatureCompass)** ([Demo](https://jackylawck.github.io/NatureCompass/)): Deterministic ipsative coaching sandbox using Hamilton-Hare allocation; formally excluded from hiring selection. (純前端確定性自比計量沙盒・高管教練與團隊覺察工具)
 - **[Spatial & Deductive Reasoning Test 空間演繹測試](https://github.com/jackylawck/Spatial-Deductive-Reasoning-Test)** ([Demo](https://jackylawck.github.io/Spatial-Deductive-Reasoning-Test/)): Pure-deduction 4×4 skyscraper spatial sandbox powered by FastLineCSP with rolling SHA-256 audit trails. (純前端 4×4 摩天透視空間演繹沙盒・確定性約束求解)
 - **[DISC Behavioral Assessment 行為偏好評估](https://github.com/jackylawck/DISC-Assessment)** ([Demo](https://jackylawck.github.io/DISC-Assessment/)): Dual-cost debiased forced-choice DISC exploration tool with NNPI metrics and client-side AES-GCM report vaults. (純前端雙面代價 DISC 行為偏好探索與本機加密報告工具)
@@ -256,7 +257,7 @@ To uphold **Non-repudiation (不可否認性)** and **Source Authenticity (來�
 ## 聯絡與認證名錄 | Connect
 
 - **Personal Hub:** [jackylawck.github.io](https://jackylawck.github.io/)
-- **Machine-Readable Governance Context:** [`llms.txt`](https://jackylawck.github.io/llms.txt) (Concise Index) · [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (Full 84-Repo Technical Ledger) · [`sitemap.xml`](https://jackylawck.github.io/sitemap.xml)
+- **Machine-Readable Governance Context:** [`llms.txt`](https://jackylawck.github.io/llms.txt) (Concise Index) · [`llms-full.txt`](https://jackylawck.github.io/llms-full.txt) (Full 85-Repo Technical Ledger) · [`sitemap.xml`](https://jackylawck.github.io/sitemap.xml)
 - **HKIHRM Fellow & Committees:** [Fellow Member List](https://www.hkihrm.org/fellow-member-list/) · [Organization Structure](https://www.hkihrm.org/zh/organization-structure1/)
 - **HKIoD INED Candidate List:** [INED Appointment Service](https://www.hkiod.com/weblist-of-candidates-for-ined-appointment-service/)
 - **DoJ GBA Mediator Panel:** [Official 2024 Roster (PDF)](https://www.doj.gov.hk/tc/legal_dispute/pdf/GBA_Mediator_Panel_2024_tc.pdf)
