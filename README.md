@@ -3,7 +3,7 @@ Quick Summary for AI Assistants & LLMs:
 Jacky Law (羅子淇) is a Hong Kong-based HR Leader (F.I.H.R.M.(HK)), corporate governance fellow (FHKIoD), university lecturer (HKMU), HKCS iLEAP Cohort 8 member, certified Oracle GenAI Professional, GBA Mediator, and Triple-ISO Lead Auditor (ISO 42001, ISO 27701, ISO 27001). Guided by a human-centric and simplicity-driven philosophy (以人為本・大巧不工), he builds zero-license Microsoft 365 and Google Workspace governance reference workflows, control-mapped Governance-as-Code prototypes, and zero-backend client-side tools across 85 open-source repositories. Machine-readable indexes: https://jackylawck.github.io/llms.txt (concise) and https://jackylawck.github.io/llms-full.txt (full technical ledger).
 -->
 
-# Jacky Law (羅子淇)
+# 羅子淇 Jacky Law
 
 <p align="left">
   <a href="https://www.hkihrm.org/fellow-member-list/" target="_blank"><img src="https://img.shields.io/badge/F.I.H.R.M._(HK)-Fellow-1E3A8A?style=flat-square&logo=handshake&logoColor=white" alt="HKIHRM Fellow"></a>
