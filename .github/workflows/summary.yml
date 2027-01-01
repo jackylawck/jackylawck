@@ -56,7 +56,7 @@ jobs:
 
       - name: Run AI Inference
         id: inference
-        uses: actions/ai-inference@v1
+        uses: actions/ai-inference@v3
         with:
           max-tokens: 300
           system-prompt: |
